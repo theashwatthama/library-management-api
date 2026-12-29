@@ -1,0 +1,598 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 4,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 4,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 4,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "src/main/java/com/example/library/Controller/AuthorController.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 44,
+      "functions": [
+        {
+          "name": "AuthorController",
+          "startLine": 19,
+          "endLine": 21,
+          "params": [
+            "authorService"
+          ]
+        },
+        {
+          "name": "getAuthorById",
+          "startLine": 23,
+          "endLine": 27,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "authorDTOList",
+          "startLine": 29,
+          "endLine": 32,
+          "params": []
+        },
+        {
+          "name": "updateBook",
+          "startLine": 34,
+          "endLine": 37,
+          "params": [
+            "id",
+            "authorDTO"
+          ]
+        },
+        {
+          "name": "createAnAuthor",
+          "startLine": 39,
+          "endLine": 43,
+          "params": [
+            "authorDTO"
+          ]
+        },
+        {
+          "name": "searhByName",
+          "startLine": 45,
+          "endLine": 48,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "deleteAuthor",
+          "startLine": 50,
+          "endLine": 54,
+          "params": [
+            "id"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AuthorController",
+          "startLine": 13,
+          "endLine": 55,
+          "methods": [
+            "AuthorController",
+            "getAuthorById",
+            "authorDTOList",
+            "updateBook",
+            "createAnAuthor",
+            "searhByName",
+            "deleteAuthor"
+          ],
+          "properties": [
+            "authorService"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AuthorController",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "AuthorController",
+          "line": 13,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getAuthorById",
+          "callee": "authorService.getAutherById",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getAuthorById",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 26
+        },
+        {
+          "caller": "authorDTOList",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 31
+        },
+        {
+          "caller": "authorDTOList",
+          "callee": "authorService.getAllAuthors",
+          "lineNumber": 31
+        },
+        {
+          "caller": "updateBook",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 36
+        },
+        {
+          "caller": "updateBook",
+          "callee": "authorService.updateAuthor",
+          "lineNumber": 36
+        },
+        {
+          "caller": "createAnAuthor",
+          "callee": "authorService.createAuthor",
+          "lineNumber": 41
+        },
+        {
+          "caller": "createAnAuthor",
+          "callee": "ResponseEntity.status(HttpStatus.CREATED).body",
+          "lineNumber": 42
+        },
+        {
+          "caller": "createAnAuthor",
+          "callee": "ResponseEntity.status",
+          "lineNumber": 42
+        },
+        {
+          "caller": "searhByName",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 47
+        },
+        {
+          "caller": "searhByName",
+          "callee": "authorService.findByName",
+          "lineNumber": 47
+        },
+        {
+          "caller": "deleteAuthor",
+          "callee": "authorService.deleteAuthor",
+          "lineNumber": 52
+        },
+        {
+          "caller": "deleteAuthor",
+          "callee": "ResponseEntity.noContent().build",
+          "lineNumber": 53
+        },
+        {
+          "caller": "deleteAuthor",
+          "callee": "ResponseEntity.noContent",
+          "lineNumber": 53
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 2,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/Service/AuthorService.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 84,
+      "nonEmptyLines": 69,
+      "functions": [
+        {
+          "name": "AuthorService",
+          "startLine": 21,
+          "endLine": 26,
+          "params": [
+            "authorRepository",
+            "modelMapper",
+            "bookRepository"
+          ]
+        },
+        {
+          "name": "getAutherById",
+          "startLine": 29,
+          "endLine": 34,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "getAllAuthors",
+          "startLine": 36,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "createAuthor",
+          "startLine": 44,
+          "endLine": 49,
+          "params": [
+            "authorDTO"
+          ]
+        },
+        {
+          "name": "findByName",
+          "startLine": 51,
+          "endLine": 56,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "deleteAuthor",
+          "startLine": 58,
+          "endLine": 66,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "updateAuthor",
+          "startLine": 68,
+          "endLine": 77,
+          "params": [
+            "id",
+            "authorDTO"
+          ]
+        },
+        {
+          "name": "isExists",
+          "startLine": 78,
+          "endLine": 83,
+          "params": [
+            "id"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AuthorService",
+          "startLine": 14,
+          "endLine": 84,
+          "methods": [
+            "AuthorService",
+            "getAutherById",
+            "getAllAuthors",
+            "createAuthor",
+            "findByName",
+            "deleteAuthor",
+            "updateAuthor",
+            "isExists"
+          ],
+          "properties": [
+            "authorRepository",
+            "modelMapper",
+            "bookRepository"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AuthorService",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "getAutherById",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "getAllAuthors",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "createAuthor",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "findByName",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "deleteAuthor",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "updateAuthor",
+          "line": 68,
+          "isDefault": false
+        },
+        {
+          "name": "isExists",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "AuthorService",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getAutherById",
+          "callee": "authorRepository.findById(id)\r\n                .map(authorEntity ->modelMapper.map(authorEntity,AuthorDTO.class)\r\n                ).orElseThrow",
+          "lineNumber": 30
+        },
+        {
+          "caller": "getAutherById",
+          "callee": "authorRepository.findById(id).map",
+          "lineNumber": 30
+        },
+        {
+          "caller": "getAutherById",
+          "callee": "authorRepository.findById",
+          "lineNumber": 30
+        },
+        {
+          "caller": "getAutherById",
+          "callee": "modelMapper.map",
+          "lineNumber": 31
+        },
+        {
+          "caller": "getAutherById",
+          "callee": "new RuntimeException",
+          "lineNumber": 33
+        },
+        {
+          "caller": "getAllAuthors",
+          "callee": "authorRepository.findAll",
+          "lineNumber": 37
+        },
+        {
+          "caller": "getAllAuthors",
+          "callee": "authorEntity1\r\n                .stream()\r\n                .map(authorEntity-> modelMapper.map(authorEntity,AuthorDTO.class)).collect",
+          "lineNumber": 38
+        },
+        {
+          "caller": "getAllAuthors",
+          "callee": "authorEntity1\r\n                .stream().map",
+          "lineNumber": 38
+        },
+        {
+          "caller": "getAllAuthors",
+          "callee": "authorEntity1.stream",
+          "lineNumber": 38
+        },
+        {
+          "caller": "getAllAuthors",
+          "callee": "modelMapper.map",
+          "lineNumber": 40
+        },
+        {
+          "caller": "getAllAuthors",
+          "callee": "Collectors.toList",
+          "lineNumber": 41
+        },
+        {
+          "caller": "createAuthor",
+          "callee": "modelMapper.map",
+          "lineNumber": 45
+        },
+        {
+          "caller": "createAuthor",
+          "callee": "authorRepository.save",
+          "lineNumber": 47
+        },
+        {
+          "caller": "createAuthor",
+          "callee": "modelMapper.map",
+          "lineNumber": 48
+        },
+        {
+          "caller": "findByName",
+          "callee": "authorRepository.findByNameContainingIgnoreCase",
+          "lineNumber": 52
+        },
+        {
+          "caller": "findByName",
+          "callee": "entity.stream()\r\n                .map(authorEntity -> modelMapper.map(authorEntity,AuthorDTO.class)).collect",
+          "lineNumber": 53
+        },
+        {
+          "caller": "findByName",
+          "callee": "entity.stream().map",
+          "lineNumber": 53
+        },
+        {
+          "caller": "findByName",
+          "callee": "entity.stream",
+          "lineNumber": 53
+        },
+        {
+          "caller": "findByName",
+          "callee": "modelMapper.map",
+          "lineNumber": 54
+        },
+        {
+          "caller": "findByName",
+          "callee": "Collectors.toList",
+          "lineNumber": 55
+        },
+        {
+          "caller": "deleteAuthor",
+          "callee": "authorRepository.findById(id).orElseThrow",
+          "lineNumber": 59
+        },
+        {
+          "caller": "deleteAuthor",
+          "callee": "authorRepository.findById",
+          "lineNumber": 59
+        },
+        {
+          "caller": "deleteAuthor",
+          "callee": "new ResourceNotFoundException",
+          "lineNumber": 61
+        },
+        {
+          "caller": "deleteAuthor",
+          "callee": "bookRepository.existsByAuthorId",
+          "lineNumber": 62
+        },
+        {
+          "caller": "deleteAuthor",
+          "callee": "new IllegalStateException",
+          "lineNumber": 63
+        },
+        {
+          "caller": "deleteAuthor",
+          "callee": "authorRepository.delete",
+          "lineNumber": 65
+        },
+        {
+          "caller": "updateAuthor",
+          "callee": "authorRepository.findById(id).orElseThrow",
+          "lineNumber": 69
+        },
+        {
+          "caller": "updateAuthor",
+          "callee": "authorRepository.findById",
+          "lineNumber": 69
+        },
+        {
+          "caller": "updateAuthor",
+          "callee": "new RuntimeException",
+          "lineNumber": 70
+        },
+        {
+          "caller": "updateAuthor",
+          "callee": "modelMapper.map",
+          "lineNumber": 71
+        },
+        {
+          "caller": "updateAuthor",
+          "callee": "existing.setId",
+          "lineNumber": 72
+        },
+        {
+          "caller": "updateAuthor",
+          "callee": "authorRepository.save",
+          "lineNumber": 74
+        },
+        {
+          "caller": "updateAuthor",
+          "callee": "modelMapper.map",
+          "lineNumber": 75
+        },
+        {
+          "caller": "isExists",
+          "callee": "authorRepository.existsById",
+          "lineNumber": 79
+        },
+        {
+          "caller": "isExists",
+          "callee": "new ResourceNotFoundException",
+          "lineNumber": 81
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 9,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 7,
+      "nonEmptyLines": 6,
+      "functions": [
+        {
+          "name": "ResourceNotFoundException",
+          "startLine": 4,
+          "endLine": 6,
+          "params": [
+            "message"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ResourceNotFoundException",
+          "startLine": 3,
+          "endLine": 7,
+          "methods": [
+            "ResourceNotFoundException"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ResourceNotFoundException",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "ResourceNotFoundException",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/dto/AuthorDTO.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 23,
+      "classes": [
+        {
+          "name": "AuthorDTO",
+          "startLine": 11,
+          "endLine": 29,
+          "methods": [],
+          "properties": [
+            "id",
+            "name",
+            "email",
+            "bio"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AuthorDTO",
+          "line": 11,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Project documentation covering overview, features, tech stack, layered architecture, and database ER diagram.",
+      "tags": [
+        "documentation",
+        "entry-point",
+        "overview"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:mvnw.cmd",
+      "type": "file",
+      "name": "mvnw.cmd",
+      "filePath": "mvnw.cmd",
+      "summary": "Windows batch wrapper script for running Maven builds without a pre-installed Maven binary.",
+      "tags": [
+        "build-system",
+        "maven",
+        "script"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:pom.xml",
+      "type": "config",
+      "name": "pom.xml",
+      "filePath": "pom.xml",
+      "summary": "Maven project descriptor configuring Spring Boot 4.1.1, Java 21, Spring Data JPA, MySQL, Lombok, ModelMapper, and Envers.",
+      "tags": [
+        "configuration",
+        "build-system",
+        "maven"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:README.md",
+      "target": "file:src/main/java/com/example/library/LibraryManagementApplication.java",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:src/main/java/com/example/library/Controller/BookController.java",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:src/main/java/com/example/library/Controller/AuthorController.java",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:pom.xml",
+      "target": "file:src/main/java/com/example/library/LibraryManagementApplication.java",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mvnw.cmd",
+      "target": "config:pom.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

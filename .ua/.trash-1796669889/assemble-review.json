@@ -1,0 +1,11 @@
+{
+  "issues": [],
+  "warnings": [],
+  "stats": {
+    "totalBatches": 5,
+    "totalNodes": 57,
+    "totalEdges": 86,
+    "droppedEdges": 0,
+    "recoveredImports": 0
+  }
+}

@@ -53,11 +53,24 @@ public class BookService {
     }
 
     public BookDTO updateBook(Long id,BookDTO bookDTO){
-        BookEntity existing=bookRepository.findById(id).orElseThrow(()->new ResourceNotFoundException("book not found with id "+id));
-        modelMapper.map(bookDTO,existing);
-        existing.setId(id);
-        BookEntity update=bookRepository.save(existing);
-        return modelMapper.map(update,BookDTO.class);
+        BookEntity existing = bookRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException(
+                        "Book not found with id: " + id));
+
+        AuthorEntity author = authorRepository
+                .findById(bookDTO.getAuthorId())
+                .orElseThrow(() -> new ResourceNotFoundException(
+                        "Author not found with id: " + bookDTO.getAuthorId()));
+
+        existing.setTitle(bookDTO.getTitle());
+        existing.setIsbn(bookDTO.getIsbn());
+        existing.setPrice(bookDTO.getPrice());
+        existing.setPublishedDate(bookDTO.getPublishedDate());
+        existing.setAuthor(author);
+
+        BookEntity updatedBook = bookRepository.save(existing);
+
+        return modelMapper.map(updatedBook, BookDTO.class);
     }
 
     public boolean isExists(Long id){

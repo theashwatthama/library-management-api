@@ -1,0 +1,170 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 3,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 3,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 28,
+      "functions": [
+        {
+          "name": "getAuthorRevision",
+          "startLine": 23,
+          "endLine": 32,
+          "params": [
+            "authorid"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "AuditComntroller",
+          "startLine": 17,
+          "endLine": 33,
+          "methods": [
+            "getAuthorRevision"
+          ],
+          "properties": [
+            "entityManagerFactory"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AuditComntroller",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getAuthorRevision",
+          "callee": "AuditReaderFactory.get",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getAuthorRevision",
+          "callee": "entityManagerFactory.createEntityManager",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getAuthorRevision",
+          "callee": "reader.getRevisions",
+          "lineNumber": 27
+        },
+        {
+          "caller": "getAuthorRevision",
+          "callee": "revisions\r\n                .stream()\r\n                .map(revisionNumber->reader.find(AuthorEntity.class,authorid,revisionNumber)).collect",
+          "lineNumber": 28
+        },
+        {
+          "caller": "getAuthorRevision",
+          "callee": "revisions\r\n                .stream().map",
+          "lineNumber": 28
+        },
+        {
+          "caller": "getAuthorRevision",
+          "callee": "revisions.stream",
+          "lineNumber": 28
+        },
+        {
+          "caller": "getAuthorRevision",
+          "callee": "reader.find",
+          "lineNumber": 30
+        },
+        {
+          "caller": "getAuthorRevision",
+          "callee": "Collectors.toList",
+          "lineNumber": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/entity/AuthorEntity.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 31,
+      "classes": [
+        {
+          "name": "AuthorEntity",
+          "startLine": 15,
+          "endLine": 39,
+          "methods": [],
+          "properties": [
+            "id",
+            "name",
+            "email",
+            "bio",
+            "books"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AuthorEntity",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/repository/AuthorRepository.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 14,
+      "nonEmptyLines": 10,
+      "classes": [
+        {
+          "name": "AuthorRepository",
+          "startLine": 10,
+          "endLine": 14,
+          "methods": [
+            "findByNameContainingIgnoreCase"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "AuthorRepository",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    }
+  ]
+}

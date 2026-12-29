@@ -1,0 +1,585 @@
+{
+  "nodes": [
+    {
+      "id": "file:.gitattributes",
+      "type": "file",
+      "name": ".gitattributes",
+      "filePath": ".gitattributes",
+      "summary": "Git attributes configuration enforcing consistent line endings across platforms.",
+      "tags": [
+        "configuration",
+        "git",
+        "repository"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.mvn/wrapper/maven-wrapper.properties",
+      "type": "config",
+      "name": "maven-wrapper.properties",
+      "filePath": ".mvn/wrapper/maven-wrapper.properties",
+      "summary": "Maven wrapper properties specifying the distribution URL and wrapper version.",
+      "tags": [
+        "configuration",
+        "build-system",
+        "maven"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:mvnw",
+      "type": "file",
+      "name": "mvnw",
+      "filePath": "mvnw",
+      "summary": "Unix shell wrapper script for executing Maven builds reproducibly.",
+      "tags": [
+        "build-system",
+        "maven",
+        "script"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/Config/AppConfig.java",
+      "type": "file",
+      "name": "AppConfig.java",
+      "filePath": "src/main/java/com/example/library/Config/AppConfig.java",
+      "summary": "Spring configuration class defining ModelMapper and JPA AuditorAware bean providers.",
+      "tags": [
+        "config",
+        "dependency-injection",
+        "spring"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/Config/AppConfig.java:AppConfig",
+      "type": "class",
+      "name": "AppConfig",
+      "filePath": "src/main/java/com/example/library/Config/AppConfig.java",
+      "lineRange": [
+        10,
+        23
+      ],
+      "summary": "AppConfig class in AppConfig.java.",
+      "tags": [
+        "config",
+        "dependency-injection",
+        "spring"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/LibraryManagementApplication.java",
+      "type": "file",
+      "name": "LibraryManagementApplication.java",
+      "filePath": "src/main/java/com/example/library/LibraryManagementApplication.java",
+      "summary": "Main Spring Boot application entry point enabling JPA auditing and bootstrapping the context.",
+      "tags": [
+        "entry-point",
+        "spring-boot",
+        "application"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/LibraryManagementApplication.java:LibraryManagementApplication",
+      "type": "class",
+      "name": "LibraryManagementApplication",
+      "filePath": "src/main/java/com/example/library/LibraryManagementApplication.java",
+      "lineRange": [
+        6,
+        12
+      ],
+      "summary": "LibraryManagementApplication class in LibraryManagementApplication.java.",
+      "tags": [
+        "entry-point",
+        "spring-boot",
+        "application"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/advices/ApiError.java",
+      "type": "file",
+      "name": "ApiError.java",
+      "filePath": "src/main/java/com/example/library/advices/ApiError.java",
+      "summary": "Model representing structured API error payloads with HTTP status, message, and sub-errors.",
+      "tags": [
+        "error-handling",
+        "response-model",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/advices/ApiError.java:ApiError",
+      "type": "class",
+      "name": "ApiError",
+      "filePath": "src/main/java/com/example/library/advices/ApiError.java",
+      "lineRange": [
+        9,
+        19
+      ],
+      "summary": "ApiError class in ApiError.java.",
+      "tags": [
+        "error-handling",
+        "response-model",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/advices/ApiResponse.java",
+      "type": "file",
+      "name": "ApiResponse.java",
+      "filePath": "src/main/java/com/example/library/advices/ApiResponse.java",
+      "summary": "Generic API response envelope wrapping data, error details, and timestamp for all endpoints.",
+      "tags": [
+        "response-model",
+        "envelope",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/advices/ApiResponse.java:ApiResponse",
+      "type": "class",
+      "name": "ApiResponse",
+      "filePath": "src/main/java/com/example/library/advices/ApiResponse.java",
+      "lineRange": [
+        7,
+        27
+      ],
+      "summary": "ApiResponse class in ApiResponse.java.",
+      "tags": [
+        "response-model",
+        "envelope",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "type": "file",
+      "name": "GlobalExceptionHandler.java",
+      "filePath": "src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "summary": "Global @RestControllerAdvice translating validation, not-found, data-integrity, and server exceptions into ApiResponse errors.",
+      "tags": [
+        "error-handling",
+        "middleware",
+        "advices"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/advices/GlobalExceptionHandler.java:GlobalExceptionHandler",
+      "type": "class",
+      "name": "GlobalExceptionHandler",
+      "filePath": "src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "lineRange": [
+        14,
+        93
+      ],
+      "summary": "GlobalExceptionHandler class in GlobalExceptionHandler.java.",
+      "tags": [
+        "error-handling",
+        "middleware",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/example/library/advices/GlobalExceptionHandler.java:handleValidationError",
+      "type": "function",
+      "name": "handleValidationError",
+      "filePath": "src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "lineRange": [
+        27,
+        42
+      ],
+      "summary": "Method handleValidationError in GlobalExceptionHandler.java.",
+      "tags": [
+        "error-handling",
+        "middleware",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/example/library/advices/GlobalExceptionHandler.java:ServerError",
+      "type": "function",
+      "name": "ServerError",
+      "filePath": "src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "lineRange": [
+        54,
+        63
+      ],
+      "summary": "Method ServerError in GlobalExceptionHandler.java.",
+      "tags": [
+        "error-handling",
+        "middleware",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/example/library/advices/GlobalExceptionHandler.java:handleDataIntegrityViolation",
+      "type": "function",
+      "name": "handleDataIntegrityViolation",
+      "filePath": "src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "lineRange": [
+        65,
+        87
+      ],
+      "summary": "Method handleDataIntegrityViolation in GlobalExceptionHandler.java.",
+      "tags": [
+        "error-handling",
+        "middleware",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "type": "file",
+      "name": "GlobalResponseHandler.java",
+      "filePath": "src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "summary": "ResponseBodyAdvice wrapping controller return values into the standard ApiResponse envelope.",
+      "tags": [
+        "middleware",
+        "response-wrapper",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/advices/GlobalResponseHandler.java:GlobalResponseHandler",
+      "type": "class",
+      "name": "GlobalResponseHandler",
+      "filePath": "src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "lineRange": [
+        12,
+        29
+      ],
+      "summary": "GlobalResponseHandler class in GlobalResponseHandler.java.",
+      "tags": [
+        "middleware",
+        "response-wrapper",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/example/library/advices/GlobalResponseHandler.java:beforeBodyWrite",
+      "type": "function",
+      "name": "beforeBodyWrite",
+      "filePath": "src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "lineRange": [
+        19,
+        28
+      ],
+      "summary": "Method beforeBodyWrite in GlobalResponseHandler.java.",
+      "tags": [
+        "middleware",
+        "response-wrapper",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/auth/AuditorAwareImpl.java",
+      "type": "file",
+      "name": "AuditorAwareImpl.java",
+      "filePath": "src/main/java/com/example/library/auth/AuditorAwareImpl.java",
+      "summary": "Spring Data AuditorAware implementation supplying the current auditor identity for entity audit fields.",
+      "tags": [
+        "auditing",
+        "jpa",
+        "auth"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/auth/AuditorAwareImpl.java:AuditorAwareImpl",
+      "type": "class",
+      "name": "AuditorAwareImpl",
+      "filePath": "src/main/java/com/example/library/auth/AuditorAwareImpl.java",
+      "lineRange": [
+        7,
+        16
+      ],
+      "summary": "AuditorAwareImpl class in AuditorAwareImpl.java.",
+      "tags": [
+        "auditing",
+        "jpa",
+        "auth"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/entity/AuditableEntity.java",
+      "type": "file",
+      "name": "AuditableEntity.java",
+      "filePath": "src/main/java/com/example/library/entity/AuditableEntity.java",
+      "summary": "MappedSuperclass providing createdDate, updatedDate, createdBy, and updatedBy audit fields for JPA entities.",
+      "tags": [
+        "data-model",
+        "auditing",
+        "base-class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/entity/AuditableEntity.java:AuditableEntity",
+      "type": "class",
+      "name": "AuditableEntity",
+      "filePath": "src/main/java/com/example/library/entity/AuditableEntity.java",
+      "lineRange": [
+        15,
+        32
+      ],
+      "summary": "AuditableEntity class in AuditableEntity.java.",
+      "tags": [
+        "data-model",
+        "auditing",
+        "base-class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:src/main/resources/application.properties",
+      "type": "config",
+      "name": "application.properties",
+      "filePath": "src/main/resources/application.properties",
+      "summary": "Spring Boot runtime configuration for MySQL datasource, Hibernate JPA settings, and Actuator endpoints.",
+      "tags": [
+        "configuration",
+        "database",
+        "spring-boot"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/test/java/com/example/library/LibraryManagementApplicationTests.java",
+      "type": "file",
+      "name": "LibraryManagementApplicationTests.java",
+      "filePath": "src/test/java/com/example/library/LibraryManagementApplicationTests.java",
+      "summary": "Spring Boot integration smoke test verifying that the application context loads cleanly.",
+      "tags": [
+        "test",
+        "spring-boot",
+        "integration-test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/test/java/com/example/library/LibraryManagementApplicationTests.java:LibraryManagementApplicationTests",
+      "type": "class",
+      "name": "LibraryManagementApplicationTests",
+      "filePath": "src/test/java/com/example/library/LibraryManagementApplicationTests.java",
+      "lineRange": [
+        6,
+        13
+      ],
+      "summary": "LibraryManagementApplicationTests class in LibraryManagementApplicationTests.java.",
+      "tags": [
+        "test",
+        "spring-boot",
+        "integration-test"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/main/java/com/example/library/Config/AppConfig.java",
+      "target": "file:src/main/java/com/example/library/auth/AuditorAwareImpl.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Config/AppConfig.java",
+      "target": "class:src/main/java/com/example/library/Config/AppConfig.java:AppConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Config/AppConfig.java",
+      "target": "class:src/main/java/com/example/library/Config/AppConfig.java:AppConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/LibraryManagementApplication.java",
+      "target": "class:src/main/java/com/example/library/LibraryManagementApplication.java:LibraryManagementApplication",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/LibraryManagementApplication.java",
+      "target": "class:src/main/java/com/example/library/LibraryManagementApplication.java:LibraryManagementApplication",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/ApiError.java",
+      "target": "class:src/main/java/com/example/library/advices/ApiError.java:ApiError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/ApiError.java",
+      "target": "class:src/main/java/com/example/library/advices/ApiError.java:ApiError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/ApiResponse.java",
+      "target": "class:src/main/java/com/example/library/advices/ApiResponse.java:ApiResponse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/ApiResponse.java",
+      "target": "class:src/main/java/com/example/library/advices/ApiResponse.java:ApiResponse",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "target": "class:src/main/java/com/example/library/advices/GlobalExceptionHandler.java:GlobalExceptionHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "target": "class:src/main/java/com/example/library/advices/GlobalExceptionHandler.java:GlobalExceptionHandler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "target": "function:src/main/java/com/example/library/advices/GlobalExceptionHandler.java:handleValidationError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "target": "function:src/main/java/com/example/library/advices/GlobalExceptionHandler.java:ServerError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "target": "function:src/main/java/com/example/library/advices/GlobalExceptionHandler.java:handleDataIntegrityViolation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "target": "class:src/main/java/com/example/library/advices/GlobalResponseHandler.java:GlobalResponseHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "target": "class:src/main/java/com/example/library/advices/GlobalResponseHandler.java:GlobalResponseHandler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "target": "function:src/main/java/com/example/library/advices/GlobalResponseHandler.java:beforeBodyWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/auth/AuditorAwareImpl.java",
+      "target": "class:src/main/java/com/example/library/auth/AuditorAwareImpl.java:AuditorAwareImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/auth/AuditorAwareImpl.java",
+      "target": "class:src/main/java/com/example/library/auth/AuditorAwareImpl.java:AuditorAwareImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/entity/AuditableEntity.java",
+      "target": "class:src/main/java/com/example/library/entity/AuditableEntity.java:AuditableEntity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/entity/AuditableEntity.java",
+      "target": "class:src/main/java/com/example/library/entity/AuditableEntity.java:AuditableEntity",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/test/java/com/example/library/LibraryManagementApplicationTests.java",
+      "target": "class:src/test/java/com/example/library/LibraryManagementApplicationTests.java:LibraryManagementApplicationTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/test/java/com/example/library/LibraryManagementApplicationTests.java",
+      "target": "class:src/test/java/com/example/library/LibraryManagementApplicationTests.java:LibraryManagementApplicationTests",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "config:src/main/resources/application.properties",
+      "target": "file:src/main/java/com/example/library/LibraryManagementApplication.java",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:.mvn/wrapper/maven-wrapper.properties",
+      "target": "file:mvnw",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mvnw",
+      "target": "config:pom.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/main/java/com/example/library/LibraryManagementApplication.java",
+      "target": "file:src/test/java/com/example/library/LibraryManagementApplicationTests.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

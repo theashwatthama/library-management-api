@@ -1,0 +1,276 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/main/java/com/example/library/Controller/AuthorController.java",
+      "type": "file",
+      "name": "AuthorController.java",
+      "filePath": "src/main/java/com/example/library/Controller/AuthorController.java",
+      "summary": "REST controller handling CRUD and name-search endpoints for library authors.",
+      "tags": [
+        "api-handler",
+        "rest-controller",
+        "authors"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/Controller/AuthorController.java:AuthorController",
+      "type": "class",
+      "name": "AuthorController",
+      "filePath": "src/main/java/com/example/library/Controller/AuthorController.java",
+      "lineRange": [
+        13,
+        55
+      ],
+      "summary": "AuthorController class in AuthorController.java.",
+      "tags": [
+        "api-handler",
+        "rest-controller",
+        "authors"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "type": "file",
+      "name": "AuthorService.java",
+      "filePath": "src/main/java/com/example/library/Service/AuthorService.java",
+      "summary": "Service layer managing author CRUD operations, name search, and deletion constraints when books exist.",
+      "tags": [
+        "service",
+        "business-logic",
+        "authors"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/Service/AuthorService.java:AuthorService",
+      "type": "class",
+      "name": "AuthorService",
+      "filePath": "src/main/java/com/example/library/Service/AuthorService.java",
+      "lineRange": [
+        14,
+        84
+      ],
+      "summary": "AuthorService class in AuthorService.java.",
+      "tags": [
+        "service",
+        "business-logic",
+        "authors"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/example/library/Service/AuthorService.java:updateAuthor",
+      "type": "function",
+      "name": "updateAuthor",
+      "filePath": "src/main/java/com/example/library/Service/AuthorService.java",
+      "lineRange": [
+        68,
+        77
+      ],
+      "summary": "Method updateAuthor in AuthorService.java.",
+      "tags": [
+        "service",
+        "business-logic",
+        "authors"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+      "type": "file",
+      "name": "ResourceNotFoundException.java",
+      "filePath": "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+      "summary": "Custom runtime exception thrown when a requested book or author resource cannot be found.",
+      "tags": [
+        "exception",
+        "error-handling",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/advices/ResourceNotFoundException.java:ResourceNotFoundException",
+      "type": "class",
+      "name": "ResourceNotFoundException",
+      "filePath": "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+      "lineRange": [
+        3,
+        7
+      ],
+      "summary": "ResourceNotFoundException class in ResourceNotFoundException.java.",
+      "tags": [
+        "exception",
+        "error-handling",
+        "advices"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/dto/AuthorDTO.java",
+      "type": "file",
+      "name": "AuthorDTO.java",
+      "filePath": "src/main/java/com/example/library/dto/AuthorDTO.java",
+      "summary": "Data Transfer Object for author payloads with validation rules and nested book references.",
+      "tags": [
+        "data-model",
+        "dto",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/dto/AuthorDTO.java:AuthorDTO",
+      "type": "class",
+      "name": "AuthorDTO",
+      "filePath": "src/main/java/com/example/library/dto/AuthorDTO.java",
+      "lineRange": [
+        11,
+        29
+      ],
+      "summary": "AuthorDTO class in AuthorDTO.java.",
+      "tags": [
+        "data-model",
+        "dto",
+        "validation"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/main/java/com/example/library/Controller/AuthorController.java",
+      "target": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/AuthorController.java",
+      "target": "file:src/main/java/com/example/library/dto/AuthorDTO.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/AuthorController.java",
+      "target": "file:src/main/java/com/example/library/dto/BookDTO.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/AuthorController.java",
+      "target": "class:src/main/java/com/example/library/Controller/AuthorController.java:AuthorController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/AuthorController.java",
+      "target": "class:src/main/java/com/example/library/Controller/AuthorController.java:AuthorController",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "target": "file:src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "target": "file:src/main/java/com/example/library/dto/AuthorDTO.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "target": "file:src/main/java/com/example/library/entity/AuthorEntity.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "target": "file:src/main/java/com/example/library/repository/AuthorRepository.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "target": "file:src/main/java/com/example/library/repository/BookRepository.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "target": "class:src/main/java/com/example/library/Service/AuthorService.java:AuthorService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "target": "class:src/main/java/com/example/library/Service/AuthorService.java:AuthorService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "target": "function:src/main/java/com/example/library/Service/AuthorService.java:updateAuthor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+      "target": "class:src/main/java/com/example/library/advices/ResourceNotFoundException.java:ResourceNotFoundException",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+      "target": "class:src/main/java/com/example/library/advices/ResourceNotFoundException.java:ResourceNotFoundException",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/dto/AuthorDTO.java",
+      "target": "class:src/main/java/com/example/library/dto/AuthorDTO.java:AuthorDTO",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/dto/AuthorDTO.java",
+      "target": "class:src/main/java/com/example/library/dto/AuthorDTO.java:AuthorDTO",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/AuthorController.java",
+      "target": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/AuthorService.java",
+      "target": "file:src/main/java/com/example/library/repository/AuthorRepository.java",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

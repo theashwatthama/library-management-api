@@ -1,0 +1,58 @@
+{
+    "projectRoot":  "D:\\Developer Tuts\\library management system",
+    "batchImportData":  {
+                            "src/main/java/com/example/library/Controller/BookController.java":  [
+                                                                                                     "src/main/java/com/example/library/Service/BookService.java",
+                                                                                                     "src/main/java/com/example/library/dto/BookDTO.java"
+                                                                                                 ],
+                            "src/main/java/com/example/library/Service/BookService.java":  [
+                                                                                               "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+                                                                                               "src/main/java/com/example/library/dto/BookDTO.java",
+                                                                                               "src/main/java/com/example/library/entity/AuthorEntity.java",
+                                                                                               "src/main/java/com/example/library/entity/BookEntity.java",
+                                                                                               "src/main/java/com/example/library/repository/AuthorRepository.java",
+                                                                                               "src/main/java/com/example/library/repository/BookRepository.java"
+                                                                                           ],
+                            "src/main/java/com/example/library/dto/BookDTO.java":  [
+
+                                                                                   ],
+                            "src/main/java/com/example/library/entity/BookEntity.java":  [
+
+                                                                                         ],
+                            "src/main/java/com/example/library/repository/BookRepository.java":  [
+                                                                                                     "src/main/java/com/example/library/entity/BookEntity.java"
+                                                                                                 ]
+                        },
+    "batchFiles":  [
+                       {
+                           "path":  "src/main/java/com/example/library/Controller/BookController.java",
+                           "language":  "java",
+                           "sizeLines":  78,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/main/java/com/example/library/Service/BookService.java",
+                           "language":  "java",
+                           "sizeLines":  113,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/main/java/com/example/library/dto/BookDTO.java",
+                           "language":  "java",
+                           "sizeLines":  43,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/main/java/com/example/library/entity/BookEntity.java",
+                           "language":  "java",
+                           "sizeLines":  44,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/main/java/com/example/library/repository/BookRepository.java",
+                           "language":  "java",
+                           "sizeLines":  17,
+                           "fileCategory":  "code"
+                       }
+                   ]
+}

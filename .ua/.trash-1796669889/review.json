@@ -1,0 +1,30 @@
+{
+  "issues": [],
+  "warnings": [
+    "Node 'file:.gitattributes' has no edges (orphan)"
+  ],
+  "stats": {
+    "totalNodes": 57,
+    "totalEdges": 86,
+    "totalLayers": 5,
+    "tourSteps": 6,
+    "nodeTypes": {
+      "file": 24,
+      "class": 21,
+      "function": 8,
+      "document": 1,
+      "config": 3
+    },
+    "edgeTypes": {
+      "imports": 21,
+      "contains": 29,
+      "exports": 21,
+      "calls": 4,
+      "inherits": 2,
+      "documents": 3,
+      "configures": 3,
+      "depends_on": 2,
+      "tested_by": 1
+    }
+  }
+}

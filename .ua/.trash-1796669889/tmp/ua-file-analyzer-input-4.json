@@ -1,0 +1,34 @@
+{
+    "projectRoot":  "D:\\Developer Tuts\\library management system",
+    "batchImportData":  {
+                            "README.md":  [
+
+                                          ],
+                            "mvnw.cmd":  [
+
+                                         ],
+                            "pom.xml":  [
+
+                                        ]
+                        },
+    "batchFiles":  [
+                       {
+                           "path":  "README.md",
+                           "language":  "markdown",
+                           "sizeLines":  318,
+                           "fileCategory":  "docs"
+                       },
+                       {
+                           "path":  "mvnw.cmd",
+                           "language":  "batch",
+                           "sizeLines":  189,
+                           "fileCategory":  "script"
+                       },
+                       {
+                           "path":  "pom.xml",
+                           "language":  "xml",
+                           "sizeLines":  145,
+                           "fileCategory":  "config"
+                       }
+                   ]
+}

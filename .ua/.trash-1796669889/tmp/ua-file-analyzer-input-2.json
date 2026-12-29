@@ -1,0 +1,49 @@
+{
+    "projectRoot":  "D:\\Developer Tuts\\library management system",
+    "batchImportData":  {
+                            "src/main/java/com/example/library/Controller/AuthorController.java":  [
+                                                                                                       "src/main/java/com/example/library/Service/AuthorService.java",
+                                                                                                       "src/main/java/com/example/library/dto/AuthorDTO.java",
+                                                                                                       "src/main/java/com/example/library/dto/BookDTO.java"
+                                                                                                   ],
+                            "src/main/java/com/example/library/Service/AuthorService.java":  [
+                                                                                                 "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+                                                                                                 "src/main/java/com/example/library/dto/AuthorDTO.java",
+                                                                                                 "src/main/java/com/example/library/entity/AuthorEntity.java",
+                                                                                                 "src/main/java/com/example/library/repository/AuthorRepository.java",
+                                                                                                 "src/main/java/com/example/library/repository/BookRepository.java"
+                                                                                             ],
+                            "src/main/java/com/example/library/advices/ResourceNotFoundException.java":  [
+
+                                                                                                         ],
+                            "src/main/java/com/example/library/dto/AuthorDTO.java":  [
+
+                                                                                     ]
+                        },
+    "batchFiles":  [
+                       {
+                           "path":  "src/main/java/com/example/library/Controller/AuthorController.java",
+                           "language":  "java",
+                           "sizeLines":  55,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/main/java/com/example/library/Service/AuthorService.java",
+                           "language":  "java",
+                           "sizeLines":  84,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+                           "language":  "java",
+                           "sizeLines":  7,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/main/java/com/example/library/dto/AuthorDTO.java",
+                           "language":  "java",
+                           "sizeLines":  29,
+                           "fileCategory":  "code"
+                       }
+                   ]
+}

@@ -1,0 +1,784 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 9,
+  "filesSkipped": [
+    ".gitattributes",
+    ".mvn/wrapper/maven-wrapper.properties",
+    "mvnw",
+    "src/main/resources/application.properties"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 9,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 9,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "src/main/java/com/example/library/Config/AppConfig.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 19,
+      "functions": [
+        {
+          "name": "getModelMapper",
+          "startLine": 13,
+          "endLine": 16,
+          "params": []
+        },
+        {
+          "name": "getAuditor",
+          "startLine": 18,
+          "endLine": 21,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AppConfig",
+          "startLine": 10,
+          "endLine": 23,
+          "methods": [
+            "getModelMapper",
+            "getAuditor"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "getModelMapper",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "AppConfig",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getModelMapper",
+          "callee": "new ModelMapper",
+          "lineNumber": 15
+        },
+        {
+          "caller": "getAuditor",
+          "callee": "new AuditorAwareImpl",
+          "lineNumber": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/LibraryManagementApplication.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 9,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 9,
+          "endLine": 11,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "LibraryManagementApplication",
+          "startLine": 6,
+          "endLine": 12,
+          "methods": [
+            "main"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "LibraryManagementApplication",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "SpringApplication.run",
+          "lineNumber": 10
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/advices/ApiError.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 19,
+      "nonEmptyLines": 14,
+      "classes": [
+        {
+          "name": "ApiError",
+          "startLine": 9,
+          "endLine": 19,
+          "methods": [],
+          "properties": [
+            "status",
+            "message",
+            "suberrors"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ApiError",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/advices/ApiResponse.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 27,
+      "nonEmptyLines": 20,
+      "functions": [
+        {
+          "name": "ApiResponse",
+          "startLine": 14,
+          "endLine": 16,
+          "params": []
+        },
+        {
+          "name": "ApiResponse",
+          "startLine": 18,
+          "endLine": 21,
+          "params": [
+            "data"
+          ]
+        },
+        {
+          "name": "ApiResponse",
+          "startLine": 23,
+          "endLine": 26,
+          "params": [
+            "apiError"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ApiResponse",
+          "startLine": 7,
+          "endLine": 27,
+          "methods": [
+            "ApiResponse",
+            "ApiResponse",
+            "ApiResponse"
+          ],
+          "properties": [
+            "timestamp",
+            "data",
+            "apiError"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ApiResponse",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "ApiResponse",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "ApiResponse",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "ApiResponse",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ApiResponse",
+          "callee": "LocalDateTime.now",
+          "lineNumber": 15
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 93,
+      "nonEmptyLines": 73,
+      "functions": [
+        {
+          "name": "handleResourseNotFound",
+          "startLine": 17,
+          "endLine": 25,
+          "params": [
+            "e"
+          ]
+        },
+        {
+          "name": "handleValidationError",
+          "startLine": 27,
+          "endLine": 42,
+          "params": [
+            "e"
+          ]
+        },
+        {
+          "name": "illegalstateHandler",
+          "startLine": 44,
+          "endLine": 51,
+          "params": [
+            "e"
+          ]
+        },
+        {
+          "name": "ServerError",
+          "startLine": 54,
+          "endLine": 63,
+          "params": [
+            "e"
+          ]
+        },
+        {
+          "name": "handleDataIntegrityViolation",
+          "startLine": 65,
+          "endLine": 87,
+          "params": [
+            "ex"
+          ]
+        },
+        {
+          "name": "buildApiResponse",
+          "startLine": 90,
+          "endLine": 92,
+          "params": [
+            "apiError"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GlobalExceptionHandler",
+          "startLine": 14,
+          "endLine": 93,
+          "methods": [
+            "handleResourseNotFound",
+            "handleValidationError",
+            "illegalstateHandler",
+            "ServerError",
+            "handleDataIntegrityViolation",
+            "buildApiResponse"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "handleResourseNotFound",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "handleValidationError",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "illegalstateHandler",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "ServerError",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "handleDataIntegrityViolation",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "GlobalExceptionHandler",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "handleResourseNotFound",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.NOT_FOUND)\r\n                .message(e.getMessage()).build",
+          "lineNumber": 20
+        },
+        {
+          "caller": "handleResourseNotFound",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.NOT_FOUND).message",
+          "lineNumber": 20
+        },
+        {
+          "caller": "handleResourseNotFound",
+          "callee": "ApiError.builder().status",
+          "lineNumber": 20
+        },
+        {
+          "caller": "handleResourseNotFound",
+          "callee": "ApiError.builder",
+          "lineNumber": 20
+        },
+        {
+          "caller": "handleResourseNotFound",
+          "callee": "e.getMessage",
+          "lineNumber": 22
+        },
+        {
+          "caller": "handleResourseNotFound",
+          "callee": "buildApiResponse",
+          "lineNumber": 24
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "e.getBindingResult()\r\n                .getAllErrors()\r\n                .stream()\r\n                .map(objectError -> objectError.getDefaultMessage()).collect",
+          "lineNumber": 29
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "e.getBindingResult()\r\n                .getAllErrors()\r\n                .stream().map",
+          "lineNumber": 29
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "e.getBindingResult()\r\n                .getAllErrors().stream",
+          "lineNumber": 29
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "e.getBindingResult().getAllErrors",
+          "lineNumber": 29
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "e.getBindingResult",
+          "lineNumber": 29
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "objectError.getDefaultMessage",
+          "lineNumber": 32
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "Collectors.toList",
+          "lineNumber": 33
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.BAD_REQUEST)\r\n                .message(\"Failed To Validate\")\r\n                .suberrors(errors).build",
+          "lineNumber": 35
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.BAD_REQUEST)\r\n                .message(\"Failed To Validate\").suberrors",
+          "lineNumber": 35
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.BAD_REQUEST).message",
+          "lineNumber": 35
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "ApiError.builder().status",
+          "lineNumber": 35
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "ApiError.builder",
+          "lineNumber": 35
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "new ResponseEntity<>",
+          "lineNumber": 41
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "new ApiResponse<>",
+          "lineNumber": 41
+        },
+        {
+          "caller": "handleValidationError",
+          "callee": "apiError.getStatus",
+          "lineNumber": 41
+        },
+        {
+          "caller": "illegalstateHandler",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.CONFLICT)\r\n                .message(e.getMessage()).build",
+          "lineNumber": 46
+        },
+        {
+          "caller": "illegalstateHandler",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.CONFLICT).message",
+          "lineNumber": 46
+        },
+        {
+          "caller": "illegalstateHandler",
+          "callee": "ApiError.builder().status",
+          "lineNumber": 46
+        },
+        {
+          "caller": "illegalstateHandler",
+          "callee": "ApiError.builder",
+          "lineNumber": 46
+        },
+        {
+          "caller": "illegalstateHandler",
+          "callee": "e.getMessage",
+          "lineNumber": 48
+        },
+        {
+          "caller": "illegalstateHandler",
+          "callee": "buildApiResponse",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ServerError",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.INTERNAL_SERVER_ERROR)\r\n                .message(\"Something went wrong\").build",
+          "lineNumber": 57
+        },
+        {
+          "caller": "ServerError",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.INTERNAL_SERVER_ERROR).message",
+          "lineNumber": 57
+        },
+        {
+          "caller": "ServerError",
+          "callee": "ApiError.builder().status",
+          "lineNumber": 57
+        },
+        {
+          "caller": "ServerError",
+          "callee": "ApiError.builder",
+          "lineNumber": 57
+        },
+        {
+          "caller": "ServerError",
+          "callee": "buildApiResponse",
+          "lineNumber": 62
+        },
+        {
+          "caller": "handleDataIntegrityViolation",
+          "callee": "ex.getMostSpecificCause().getMessage",
+          "lineNumber": 69
+        },
+        {
+          "caller": "handleDataIntegrityViolation",
+          "callee": "ex.getMostSpecificCause",
+          "lineNumber": 69
+        },
+        {
+          "caller": "handleDataIntegrityViolation",
+          "callee": "cause.toLowerCase",
+          "lineNumber": 73
+        },
+        {
+          "caller": "handleDataIntegrityViolation",
+          "callee": "lower.contains",
+          "lineNumber": 74
+        },
+        {
+          "caller": "handleDataIntegrityViolation",
+          "callee": "lower.contains",
+          "lineNumber": 76
+        },
+        {
+          "caller": "handleDataIntegrityViolation",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.CONFLICT)\r\n                .message(message).build",
+          "lineNumber": 81
+        },
+        {
+          "caller": "handleDataIntegrityViolation",
+          "callee": "ApiError.builder()\r\n                .status(HttpStatus.CONFLICT).message",
+          "lineNumber": 81
+        },
+        {
+          "caller": "handleDataIntegrityViolation",
+          "callee": "ApiError.builder().status",
+          "lineNumber": 81
+        },
+        {
+          "caller": "handleDataIntegrityViolation",
+          "callee": "ApiError.builder",
+          "lineNumber": 81
+        },
+        {
+          "caller": "handleDataIntegrityViolation",
+          "callee": "buildApiResponse",
+          "lineNumber": 86
+        },
+        {
+          "caller": "buildApiResponse",
+          "callee": "new ResponseEntity<>",
+          "lineNumber": 91
+        },
+        {
+          "caller": "buildApiResponse",
+          "callee": "new ApiResponse<>",
+          "lineNumber": 91
+        },
+        {
+          "caller": "buildApiResponse",
+          "callee": "apiError.getStatus",
+          "lineNumber": 91
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 25,
+      "functions": [
+        {
+          "name": "supports",
+          "startLine": 14,
+          "endLine": 17,
+          "params": [
+            "returnType",
+            "converterType"
+          ]
+        },
+        {
+          "name": "beforeBodyWrite",
+          "startLine": 19,
+          "endLine": 28,
+          "params": [
+            "body",
+            "returnType",
+            "selectedContentType",
+            "selectedConverterType",
+            "request",
+            "response"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GlobalResponseHandler",
+          "startLine": 12,
+          "endLine": 29,
+          "methods": [
+            "supports",
+            "beforeBodyWrite"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "supports",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "beforeBodyWrite",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "GlobalResponseHandler",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "beforeBodyWrite",
+          "callee": "new ApiResponse<>",
+          "lineNumber": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/auth/AuditorAwareImpl.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "functions": [
+        {
+          "name": "getCurrentAuditor",
+          "startLine": 8,
+          "endLine": 15,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AuditorAwareImpl",
+          "startLine": 7,
+          "endLine": 16,
+          "methods": [
+            "getCurrentAuditor"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "getCurrentAuditor",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "AuditorAwareImpl",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getCurrentAuditor",
+          "callee": "Optional.of",
+          "lineNumber": 14
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/entity/AuditableEntity.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 25,
+      "classes": [
+        {
+          "name": "AuditableEntity",
+          "startLine": 15,
+          "endLine": 32,
+          "methods": [],
+          "properties": [
+            "createdDate",
+            "updatedTime",
+            "createdBy",
+            "updatedBy"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AuditableEntity",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/test/java/com/example/library/LibraryManagementApplicationTests.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 13,
+      "nonEmptyLines": 9,
+      "functions": [
+        {
+          "name": "contextLoads",
+          "startLine": 9,
+          "endLine": 11,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "LibraryManagementApplicationTests",
+          "startLine": 6,
+          "endLine": 13,
+          "methods": [
+            "contextLoads"
+          ],
+          "properties": []
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    }
+  ]
+}

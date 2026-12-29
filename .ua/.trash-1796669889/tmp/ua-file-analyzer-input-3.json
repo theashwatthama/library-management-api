@@ -1,0 +1,35 @@
+{
+    "projectRoot":  "D:\\Developer Tuts\\library management system",
+    "batchImportData":  {
+                            "src/main/java/com/example/library/Controller/AuditComntroller.java":  [
+                                                                                                       "src/main/java/com/example/library/entity/AuthorEntity.java"
+                                                                                                   ],
+                            "src/main/java/com/example/library/entity/AuthorEntity.java":  [
+
+                                                                                           ],
+                            "src/main/java/com/example/library/repository/AuthorRepository.java":  [
+                                                                                                       "src/main/java/com/example/library/entity/AuthorEntity.java",
+                                                                                                       "src/main/java/com/example/library/entity/BookEntity.java"
+                                                                                                   ]
+                        },
+    "batchFiles":  [
+                       {
+                           "path":  "src/main/java/com/example/library/Controller/AuditComntroller.java",
+                           "language":  "java",
+                           "sizeLines":  33,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/main/java/com/example/library/entity/AuthorEntity.java",
+                           "language":  "java",
+                           "sizeLines":  39,
+                           "fileCategory":  "code"
+                       },
+                       {
+                           "path":  "src/main/java/com/example/library/repository/AuthorRepository.java",
+                           "language":  "java",
+                           "sizeLines":  13,
+                           "fileCategory":  "code"
+                       }
+                   ]
+}

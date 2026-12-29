@@ -1,0 +1,1988 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "c94f6a4200571282a558e1a0542cc1720da9d846",
+  "generatedAt": "2026-12-07T13:28:08.601Z",
+  "files": {
+    ".gitattributes": {
+      "filePath": ".gitattributes",
+      "contentHash": "5775a77ad2f6d12dde053a3fb0cca4309189163f0888f4e7e984cd0ab327028b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 3,
+      "hasStructuralAnalysis": false
+    },
+    ".mvn/wrapper/maven-wrapper.properties": {
+      "filePath": ".mvn/wrapper/maven-wrapper.properties",
+      "contentHash": "488e1b3f2e641779d4636abf9390845f901e64607261bc3c0b0bfe4fe96e6706",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": false
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "359c388591fbb5f66577ce38f362c75bde5122ad576367d1cb6182f8ab3c2d06",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 319,
+      "hasStructuralAnalysis": false
+    },
+    "mvnw": {
+      "filePath": "mvnw",
+      "contentHash": "cae96cef89ebea3531221f4ae17c23cf8edf67d00eae8306d4186ae1bbed4d02",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 296,
+      "hasStructuralAnalysis": false
+    },
+    "mvnw.cmd": {
+      "filePath": "mvnw.cmd",
+      "contentHash": "4a361e1374a3e5ad6d03e18e9adc0cf181ac5058ac6203b76f0ba3b456b56481",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 190,
+      "hasStructuralAnalysis": false
+    },
+    "pom.xml": {
+      "filePath": "pom.xml",
+      "contentHash": "ad1c0d7318649f79a6cf08b722c4cab7b8fced61631333a527a723b3453cae8a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 146,
+      "hasStructuralAnalysis": false
+    },
+    "src/main/java/com/example/library/Config/AppConfig.java": {
+      "filePath": "src/main/java/com/example/library/Config/AppConfig.java",
+      "contentHash": "3b6c52a99650a360fc808177e83ac22fea5289e6fed89cd5973c6da5a364c58d",
+      "functions": [
+        {
+          "name": "getModelMapper",
+          "params": [],
+          "returnType": "ModelMapper",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "getAuditor",
+          "params": [],
+          "returnType": "AuditorAware<String>",
+          "exported": false,
+          "lineCount": 4
+        }
+      ],
+      "classes": [
+        {
+          "name": "AppConfig",
+          "methods": [
+            "getModelMapper",
+            "getAuditor"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 14
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.example.library.auth.AuditorAwareImpl",
+          "specifiers": [
+            "AuditorAwareImpl"
+          ]
+        },
+        {
+          "source": "org.modelmapper.ModelMapper",
+          "specifiers": [
+            "ModelMapper"
+          ]
+        },
+        {
+          "source": "org.springframework.context.annotation.Bean",
+          "specifiers": [
+            "Bean"
+          ]
+        },
+        {
+          "source": "org.springframework.context.annotation.Configuration",
+          "specifiers": [
+            "Configuration"
+          ]
+        },
+        {
+          "source": "org.springframework.data.domain.AuditorAware",
+          "specifiers": [
+            "AuditorAware"
+          ]
+        },
+        {
+          "source": "org.springframework.data.jpa.repository.config.EnableJpaAuditing",
+          "specifiers": [
+            "EnableJpaAuditing"
+          ]
+        }
+      ],
+      "exports": [
+        "getModelMapper",
+        "AppConfig"
+      ],
+      "totalLines": 24,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/Controller/AuditComntroller.java": {
+      "filePath": "src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "contentHash": "8033b012d6ce344c6a4b0e2c4678d12a46493d544cebef70a9d40ed754ce7b4b",
+      "functions": [
+        {
+          "name": "getAuthorRevision",
+          "params": [
+            "authorid"
+          ],
+          "returnType": "List<AuthorEntity>",
+          "exported": false,
+          "lineCount": 10
+        }
+      ],
+      "classes": [
+        {
+          "name": "AuditComntroller",
+          "methods": [
+            "getAuthorRevision"
+          ],
+          "properties": [
+            "entityManagerFactory"
+          ],
+          "exported": true,
+          "lineCount": 17
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.example.library.entity.AuthorEntity",
+          "specifiers": [
+            "AuthorEntity"
+          ]
+        },
+        {
+          "source": "jakarta.persistence.EntityManagerFactory",
+          "specifiers": [
+            "EntityManagerFactory"
+          ]
+        },
+        {
+          "source": "org.hibernate.envers.AuditReader",
+          "specifiers": [
+            "AuditReader"
+          ]
+        },
+        {
+          "source": "org.hibernate.envers.AuditReaderFactory",
+          "specifiers": [
+            "AuditReaderFactory"
+          ]
+        },
+        {
+          "source": "org.springframework.beans.factory.annotation.Autowired",
+          "specifiers": [
+            "Autowired"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.GetMapping",
+          "specifiers": [
+            "GetMapping"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.PathVariable",
+          "specifiers": [
+            "PathVariable"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.RequestMapping",
+          "specifiers": [
+            "RequestMapping"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.RestController",
+          "specifiers": [
+            "RestController"
+          ]
+        },
+        {
+          "source": "java.time.LocalDate",
+          "specifiers": [
+            "LocalDate"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.stream.Collectors",
+          "specifiers": [
+            "Collectors"
+          ]
+        }
+      ],
+      "exports": [
+        "AuditComntroller"
+      ],
+      "totalLines": 34,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/Controller/AuthorController.java": {
+      "filePath": "src/main/java/com/example/library/Controller/AuthorController.java",
+      "contentHash": "a175054f3dd9e73914f748f56c39d6f8f9af35a2d20a0706b14b2078a372e6ca",
+      "functions": [
+        {
+          "name": "AuthorController",
+          "params": [
+            "authorService"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "getAuthorById",
+          "params": [
+            "id"
+          ],
+          "returnType": "ResponseEntity<AuthorDTO>",
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "authorDTOList",
+          "params": [],
+          "returnType": "ResponseEntity<List<AuthorDTO>>",
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "updateBook",
+          "params": [
+            "id",
+            "authorDTO"
+          ],
+          "returnType": "ResponseEntity<AuthorDTO>",
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "createAnAuthor",
+          "params": [
+            "authorDTO"
+          ],
+          "returnType": "ResponseEntity<AuthorDTO>",
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "searhByName",
+          "params": [
+            "name"
+          ],
+          "returnType": "ResponseEntity<List<AuthorDTO>>",
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "deleteAuthor",
+          "params": [
+            "id"
+          ],
+          "returnType": "ResponseEntity<Void>",
+          "exported": false,
+          "lineCount": 5
+        }
+      ],
+      "classes": [
+        {
+          "name": "AuthorController",
+          "methods": [
+            "AuthorController",
+            "getAuthorById",
+            "authorDTOList",
+            "updateBook",
+            "createAnAuthor",
+            "searhByName",
+            "deleteAuthor"
+          ],
+          "properties": [
+            "authorService"
+          ],
+          "exported": true,
+          "lineCount": 43
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.example.library.Service.AuthorService",
+          "specifiers": [
+            "AuthorService"
+          ]
+        },
+        {
+          "source": "com.example.library.dto.AuthorDTO",
+          "specifiers": [
+            "AuthorDTO"
+          ]
+        },
+        {
+          "source": "com.example.library.dto.BookDTO",
+          "specifiers": [
+            "BookDTO"
+          ]
+        },
+        {
+          "source": "jakarta.validation.Valid",
+          "specifiers": [
+            "Valid"
+          ]
+        },
+        {
+          "source": "org.springframework.http.HttpStatus",
+          "specifiers": [
+            "HttpStatus"
+          ]
+        },
+        {
+          "source": "org.springframework.http.ResponseEntity",
+          "specifiers": [
+            "ResponseEntity"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "AuthorController",
+        "AuthorController"
+      ],
+      "totalLines": 56,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/Controller/BookController.java": {
+      "filePath": "src/main/java/com/example/library/Controller/BookController.java",
+      "contentHash": "98ce9372583b09cda3df8844c211682e012045e5eb184464e5d1cc25bb544fe4",
+      "functions": [
+        {
+          "name": "BookController",
+          "params": [
+            "bookService"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "createABook",
+          "params": [
+            "bookDTO"
+          ],
+          "returnType": "ResponseEntity<BookDTO>",
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "getAllBooks",
+          "params": [],
+          "returnType": "ResponseEntity<List<BookDTO>>",
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "getBookById",
+          "params": [
+            "id"
+          ],
+          "returnType": "ResponseEntity<BookDTO>",
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "updateBook",
+          "params": [
+            "id",
+            "bookDTO"
+          ],
+          "returnType": "ResponseEntity<BookDTO>",
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "deleteBookById",
+          "params": [
+            "id"
+          ],
+          "returnType": "ResponseEntity<String>",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "assignAuthor",
+          "params": [
+            "bookid",
+            "authorid"
+          ],
+          "returnType": "ResponseEntity<BookDTO>",
+          "exported": false,
+          "lineCount": 7
+        },
+        {
+          "name": "searchBookByTitle",
+          "params": [
+            "title"
+          ],
+          "returnType": "ResponseEntity<List<BookDTO>>",
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "bookPublishedAfterDate",
+          "params": [
+            "date"
+          ],
+          "returnType": "ResponseEntity<List<BookDTO>>",
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "getBooksByAuthor",
+          "params": [
+            "authorid"
+          ],
+          "returnType": "ResponseEntity<List<BookDTO>>",
+          "exported": false,
+          "lineCount": 4
+        }
+      ],
+      "classes": [
+        {
+          "name": "BookController",
+          "methods": [
+            "BookController",
+            "createABook",
+            "getAllBooks",
+            "getBookById",
+            "updateBook",
+            "deleteBookById",
+            "assignAuthor",
+            "searchBookByTitle",
+            "bookPublishedAfterDate",
+            "getBooksByAuthor"
+          ],
+          "properties": [
+            "bookService"
+          ],
+          "exported": true,
+          "lineCount": 66
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.example.library.Service.BookService",
+          "specifiers": [
+            "BookService"
+          ]
+        },
+        {
+          "source": "com.example.library.dto.BookDTO",
+          "specifiers": [
+            "BookDTO"
+          ]
+        },
+        {
+          "source": "jakarta.validation.Valid",
+          "specifiers": [
+            "Valid"
+          ]
+        },
+        {
+          "source": "org.springframework.http.HttpStatus",
+          "specifiers": [
+            "HttpStatus"
+          ]
+        },
+        {
+          "source": "org.springframework.http.ResponseEntity",
+          "specifiers": [
+            "ResponseEntity"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "java.time.LocalDate",
+          "specifiers": [
+            "LocalDate"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "BookController",
+        "deleteBookById",
+        "BookController"
+      ],
+      "totalLines": 79,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/LibraryManagementApplication.java": {
+      "filePath": "src/main/java/com/example/library/LibraryManagementApplication.java",
+      "contentHash": "833c52cfd70ea78d5e34d1b58947b40c96296a6670f8744b32afe28442999953",
+      "functions": [
+        {
+          "name": "main",
+          "params": [
+            "args"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "classes": [
+        {
+          "name": "LibraryManagementApplication",
+          "methods": [
+            "main"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "imports": [
+        {
+          "source": "org.springframework.boot.SpringApplication",
+          "specifiers": [
+            "SpringApplication"
+          ]
+        },
+        {
+          "source": "org.springframework.boot.autoconfigure.SpringBootApplication",
+          "specifiers": [
+            "SpringBootApplication"
+          ]
+        }
+      ],
+      "exports": [
+        "main",
+        "LibraryManagementApplication"
+      ],
+      "totalLines": 13,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/Service/AuthorService.java": {
+      "filePath": "src/main/java/com/example/library/Service/AuthorService.java",
+      "contentHash": "e1c6c5a55912e7c7925a5c011326e096f0118064855aa7088642add35a8bd2af",
+      "functions": [
+        {
+          "name": "AuthorService",
+          "params": [
+            "authorRepository",
+            "modelMapper",
+            "bookRepository"
+          ],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "getAutherById",
+          "params": [
+            "id"
+          ],
+          "returnType": "AuthorDTO",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "getAllAuthors",
+          "params": [],
+          "returnType": "List<AuthorDTO>",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "createAuthor",
+          "params": [
+            "authorDTO"
+          ],
+          "returnType": "AuthorDTO",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "findByName",
+          "params": [
+            "name"
+          ],
+          "returnType": "List<AuthorDTO>",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "deleteAuthor",
+          "params": [
+            "id"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "updateAuthor",
+          "params": [
+            "id",
+            "authorDTO"
+          ],
+          "returnType": "AuthorDTO",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "isExists",
+          "params": [
+            "id"
+          ],
+          "returnType": "boolean",
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "classes": [
+        {
+          "name": "AuthorService",
+          "methods": [
+            "AuthorService",
+            "getAutherById",
+            "getAllAuthors",
+            "createAuthor",
+            "findByName",
+            "deleteAuthor",
+            "updateAuthor",
+            "isExists"
+          ],
+          "properties": [
+            "authorRepository",
+            "modelMapper",
+            "bookRepository"
+          ],
+          "exported": true,
+          "lineCount": 71
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.example.library.advices.ResourceNotFoundException",
+          "specifiers": [
+            "ResourceNotFoundException"
+          ]
+        },
+        {
+          "source": "com.example.library.dto.AuthorDTO",
+          "specifiers": [
+            "AuthorDTO"
+          ]
+        },
+        {
+          "source": "com.example.library.entity.AuthorEntity",
+          "specifiers": [
+            "AuthorEntity"
+          ]
+        },
+        {
+          "source": "com.example.library.repository.AuthorRepository",
+          "specifiers": [
+            "AuthorRepository"
+          ]
+        },
+        {
+          "source": "com.example.library.repository.BookRepository",
+          "specifiers": [
+            "BookRepository"
+          ]
+        },
+        {
+          "source": "org.modelmapper.ModelMapper",
+          "specifiers": [
+            "ModelMapper"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.stream.Collectors",
+          "specifiers": [
+            "Collectors"
+          ]
+        }
+      ],
+      "exports": [
+        "AuthorService",
+        "getAutherById",
+        "getAllAuthors",
+        "createAuthor",
+        "findByName",
+        "deleteAuthor",
+        "updateAuthor",
+        "isExists",
+        "AuthorService"
+      ],
+      "totalLines": 85,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/Service/BookService.java": {
+      "filePath": "src/main/java/com/example/library/Service/BookService.java",
+      "contentHash": "6b0fc7bbf8efdbc22ee91d06af44bf0c2256a49fdf7e42ac43d0351374ac033c",
+      "functions": [
+        {
+          "name": "BookService",
+          "params": [
+            "bookRepository",
+            "modelMapper",
+            "authorRepository"
+          ],
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "createBook",
+          "params": [
+            "bookDTO"
+          ],
+          "returnType": "BookDTO",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "getAll",
+          "params": [],
+          "returnType": "List<BookDTO>",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "getBookById",
+          "params": [
+            "id"
+          ],
+          "returnType": "BookDTO",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "updateBook",
+          "params": [
+            "id",
+            "bookDTO"
+          ],
+          "returnType": "BookDTO",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "isExists",
+          "params": [
+            "id"
+          ],
+          "returnType": "boolean",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "deleteBook",
+          "params": [
+            "id"
+          ],
+          "returnType": "boolean",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "assignAuthor",
+          "params": [
+            "authorId",
+            "bookId"
+          ],
+          "returnType": "BookDTO",
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "searchBookByTitle",
+          "params": [
+            "title"
+          ],
+          "returnType": "List<BookDTO>",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "findByPublishedAfter",
+          "params": [
+            "date"
+          ],
+          "returnType": "List<BookDTO>",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "findByAuthorId",
+          "params": [
+            "id"
+          ],
+          "returnType": "List<BookDTO>",
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "classes": [
+        {
+          "name": "BookService",
+          "methods": [
+            "BookService",
+            "createBook",
+            "getAll",
+            "getBookById",
+            "updateBook",
+            "isExists",
+            "deleteBook",
+            "assignAuthor",
+            "searchBookByTitle",
+            "findByPublishedAfter",
+            "findByAuthorId"
+          ],
+          "properties": [
+            "bookRepository",
+            "modelMapper",
+            "authorRepository"
+          ],
+          "exported": true,
+          "lineCount": 98
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.example.library.advices.ResourceNotFoundException",
+          "specifiers": [
+            "ResourceNotFoundException"
+          ]
+        },
+        {
+          "source": "com.example.library.dto.BookDTO",
+          "specifiers": [
+            "BookDTO"
+          ]
+        },
+        {
+          "source": "com.example.library.entity.AuthorEntity",
+          "specifiers": [
+            "AuthorEntity"
+          ]
+        },
+        {
+          "source": "com.example.library.entity.BookEntity",
+          "specifiers": [
+            "BookEntity"
+          ]
+        },
+        {
+          "source": "com.example.library.repository.AuthorRepository",
+          "specifiers": [
+            "AuthorRepository"
+          ]
+        },
+        {
+          "source": "com.example.library.repository.BookRepository",
+          "specifiers": [
+            "BookRepository"
+          ]
+        },
+        {
+          "source": "org.modelmapper.ModelMapper",
+          "specifiers": [
+            "ModelMapper"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        },
+        {
+          "source": "java.time.LocalDate",
+          "specifiers": [
+            "LocalDate"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.stream.Collectors",
+          "specifiers": [
+            "Collectors"
+          ]
+        }
+      ],
+      "exports": [
+        "BookService",
+        "createBook",
+        "getAll",
+        "getBookById",
+        "updateBook",
+        "isExists",
+        "deleteBook",
+        "assignAuthor",
+        "searchBookByTitle",
+        "findByPublishedAfter",
+        "findByAuthorId",
+        "BookService"
+      ],
+      "totalLines": 114,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/advices/ApiError.java": {
+      "filePath": "src/main/java/com/example/library/advices/ApiError.java",
+      "contentHash": "2f17706f601c9a54f9846814039f3c1eec09c0dbe6bf85994c0fcd62bb37f089",
+      "functions": [],
+      "classes": [
+        {
+          "name": "ApiError",
+          "methods": [],
+          "properties": [
+            "status",
+            "message",
+            "suberrors"
+          ],
+          "exported": true,
+          "lineCount": 11
+        }
+      ],
+      "imports": [
+        {
+          "source": "org.springframework.http.HttpStatus",
+          "specifiers": [
+            "HttpStatus"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "ApiError"
+      ],
+      "totalLines": 20,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/advices/ApiResponse.java": {
+      "filePath": "src/main/java/com/example/library/advices/ApiResponse.java",
+      "contentHash": "7de1f7d0f718db343fa9156934273adea040cd243d0f5b53e3185debb909ffb7",
+      "functions": [
+        {
+          "name": "ApiResponse",
+          "params": [],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "ApiResponse",
+          "params": [
+            "data"
+          ],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "ApiResponse",
+          "params": [
+            "apiError"
+          ],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "classes": [
+        {
+          "name": "ApiResponse",
+          "methods": [
+            "ApiResponse",
+            "ApiResponse",
+            "ApiResponse"
+          ],
+          "properties": [
+            "timestamp",
+            "data",
+            "apiError"
+          ],
+          "exported": true,
+          "lineCount": 21
+        }
+      ],
+      "imports": [
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "ApiResponse",
+        "ApiResponse",
+        "ApiResponse",
+        "ApiResponse"
+      ],
+      "totalLines": 28,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/advices/GlobalExceptionHandler.java": {
+      "filePath": "src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "contentHash": "7d3c3216960462ecfdcdf98cb5dcbe9d42287088a0fd0abeb030845d78e08a32",
+      "functions": [
+        {
+          "name": "handleResourseNotFound",
+          "params": [
+            "e"
+          ],
+          "returnType": "ResponseEntity<ApiResponse<?>>",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "handleValidationError",
+          "params": [
+            "e"
+          ],
+          "returnType": "ResponseEntity<ApiResponse<?>>",
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "illegalstateHandler",
+          "params": [
+            "e"
+          ],
+          "returnType": "ResponseEntity<ApiResponse<?>>",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "ServerError",
+          "params": [
+            "e"
+          ],
+          "returnType": "ResponseEntity<ApiResponse<?>>",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "handleDataIntegrityViolation",
+          "params": [
+            "ex"
+          ],
+          "returnType": "ResponseEntity<ApiResponse<?>>",
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "buildApiResponse",
+          "params": [
+            "apiError"
+          ],
+          "returnType": "ResponseEntity<ApiResponse<?>>",
+          "exported": false,
+          "lineCount": 3
+        }
+      ],
+      "classes": [
+        {
+          "name": "GlobalExceptionHandler",
+          "methods": [
+            "handleResourseNotFound",
+            "handleValidationError",
+            "illegalstateHandler",
+            "ServerError",
+            "handleDataIntegrityViolation",
+            "buildApiResponse"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 80
+        }
+      ],
+      "imports": [
+        {
+          "source": "jakarta.servlet.http.HttpServletRequest",
+          "specifiers": [
+            "HttpServletRequest"
+          ]
+        },
+        {
+          "source": "org.springframework.dao.DataIntegrityViolationException",
+          "specifiers": [
+            "DataIntegrityViolationException"
+          ]
+        },
+        {
+          "source": "org.springframework.http.HttpStatus",
+          "specifiers": [
+            "HttpStatus"
+          ]
+        },
+        {
+          "source": "org.springframework.http.ResponseEntity",
+          "specifiers": [
+            "ResponseEntity"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.MethodArgumentNotValidException",
+          "specifiers": [
+            "MethodArgumentNotValidException"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.ExceptionHandler",
+          "specifiers": [
+            "ExceptionHandler"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.RestControllerAdvice",
+          "specifiers": [
+            "RestControllerAdvice"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.stream.Collectors",
+          "specifiers": [
+            "Collectors"
+          ]
+        }
+      ],
+      "exports": [
+        "handleResourseNotFound",
+        "handleValidationError",
+        "illegalstateHandler",
+        "ServerError",
+        "handleDataIntegrityViolation",
+        "GlobalExceptionHandler"
+      ],
+      "totalLines": 94,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/advices/GlobalResponseHandler.java": {
+      "filePath": "src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "contentHash": "f7efe56ee774d20c9491f1c11f240ff8e4a84ba00c228324420d4f235696f7a2",
+      "functions": [
+        {
+          "name": "supports",
+          "params": [
+            "returnType",
+            "converterType"
+          ],
+          "returnType": "boolean",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "beforeBodyWrite",
+          "params": [
+            "body",
+            "returnType",
+            "selectedContentType",
+            "selectedConverterType",
+            "request",
+            "response"
+          ],
+          "returnType": "Object",
+          "exported": true,
+          "lineCount": 10
+        }
+      ],
+      "classes": [
+        {
+          "name": "GlobalResponseHandler",
+          "methods": [
+            "supports",
+            "beforeBodyWrite"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 18
+        }
+      ],
+      "imports": [
+        {
+          "source": "org.jspecify.annotations.Nullable",
+          "specifiers": [
+            "Nullable"
+          ]
+        },
+        {
+          "source": "org.springframework.core.MethodParameter",
+          "specifiers": [
+            "MethodParameter"
+          ]
+        },
+        {
+          "source": "org.springframework.http.MediaType",
+          "specifiers": [
+            "MediaType"
+          ]
+        },
+        {
+          "source": "org.springframework.http.converter.HttpMessageConverter",
+          "specifiers": [
+            "HttpMessageConverter"
+          ]
+        },
+        {
+          "source": "org.springframework.http.server.ServerHttpRequest",
+          "specifiers": [
+            "ServerHttpRequest"
+          ]
+        },
+        {
+          "source": "org.springframework.http.server.ServerHttpResponse",
+          "specifiers": [
+            "ServerHttpResponse"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.RestControllerAdvice",
+          "specifiers": [
+            "RestControllerAdvice"
+          ]
+        },
+        {
+          "source": "org.springframework.web.servlet.mvc.method.annotation.ResponseBodyAdvice",
+          "specifiers": [
+            "ResponseBodyAdvice"
+          ]
+        }
+      ],
+      "exports": [
+        "supports",
+        "beforeBodyWrite",
+        "GlobalResponseHandler"
+      ],
+      "totalLines": 30,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/advices/ResourceNotFoundException.java": {
+      "filePath": "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+      "contentHash": "a5477a8bfdab8bc9c417a43e24114cb265aa75dd3317d9daee1eacfef2df37d4",
+      "functions": [
+        {
+          "name": "ResourceNotFoundException",
+          "params": [
+            "message"
+          ],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "classes": [
+        {
+          "name": "ResourceNotFoundException",
+          "methods": [
+            "ResourceNotFoundException"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 5
+        }
+      ],
+      "imports": [],
+      "exports": [
+        "ResourceNotFoundException",
+        "ResourceNotFoundException"
+      ],
+      "totalLines": 8,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/auth/AuditorAwareImpl.java": {
+      "filePath": "src/main/java/com/example/library/auth/AuditorAwareImpl.java",
+      "contentHash": "8e1e1048d1818adc7124d704cc25a430f595064a15e7c309aed8f61e74dbdac6",
+      "functions": [
+        {
+          "name": "getCurrentAuditor",
+          "params": [],
+          "returnType": "Optional<String>",
+          "exported": true,
+          "lineCount": 8
+        }
+      ],
+      "classes": [
+        {
+          "name": "AuditorAwareImpl",
+          "methods": [
+            "getCurrentAuditor"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 10
+        }
+      ],
+      "imports": [
+        {
+          "source": "org.springframework.data.domain.AuditorAware",
+          "specifiers": [
+            "AuditorAware"
+          ]
+        },
+        {
+          "source": "java.util.Optional",
+          "specifiers": [
+            "Optional"
+          ]
+        }
+      ],
+      "exports": [
+        "getCurrentAuditor",
+        "AuditorAwareImpl"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/dto/AuthorDTO.java": {
+      "filePath": "src/main/java/com/example/library/dto/AuthorDTO.java",
+      "contentHash": "d6f6351167f369d394034d25670816459afc97369ac0202c3f826992c043b4cc",
+      "functions": [],
+      "classes": [
+        {
+          "name": "AuthorDTO",
+          "methods": [],
+          "properties": [
+            "id",
+            "name",
+            "email",
+            "bio"
+          ],
+          "exported": true,
+          "lineCount": 19
+        }
+      ],
+      "imports": [
+        {
+          "source": "jakarta.validation.constraints.Email",
+          "specifiers": [
+            "Email"
+          ]
+        },
+        {
+          "source": "jakarta.validation.constraints.NotBlank",
+          "specifiers": [
+            "NotBlank"
+          ]
+        },
+        {
+          "source": "jakarta.validation.constraints.Size",
+          "specifiers": [
+            "Size"
+          ]
+        },
+        {
+          "source": "lombok.AllArgsConstructor",
+          "specifiers": [
+            "AllArgsConstructor"
+          ]
+        },
+        {
+          "source": "lombok.Getter",
+          "specifiers": [
+            "Getter"
+          ]
+        },
+        {
+          "source": "lombok.NoArgsConstructor",
+          "specifiers": [
+            "NoArgsConstructor"
+          ]
+        },
+        {
+          "source": "lombok.Setter",
+          "specifiers": [
+            "Setter"
+          ]
+        }
+      ],
+      "exports": [
+        "AuthorDTO"
+      ],
+      "totalLines": 30,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/dto/BookDTO.java": {
+      "filePath": "src/main/java/com/example/library/dto/BookDTO.java",
+      "contentHash": "544df3906f59d57ba1a2b80d076db286ed97d604d719a017a63d8020f7115c94",
+      "functions": [],
+      "classes": [
+        {
+          "name": "BookDTO",
+          "methods": [],
+          "properties": [
+            "id",
+            "title",
+            "isbn",
+            "publishedDate",
+            "price",
+            "authorId"
+          ],
+          "exported": true,
+          "lineCount": 28
+        }
+      ],
+      "imports": [
+        {
+          "source": "jakarta.persistence.UniqueConstraint",
+          "specifiers": [
+            "UniqueConstraint"
+          ]
+        },
+        {
+          "source": "jakarta.validation.constraints.NotBlank",
+          "specifiers": [
+            "NotBlank"
+          ]
+        },
+        {
+          "source": "jakarta.validation.constraints.NotNull",
+          "specifiers": [
+            "NotNull"
+          ]
+        },
+        {
+          "source": "jakarta.validation.constraints.Positive",
+          "specifiers": [
+            "Positive"
+          ]
+        },
+        {
+          "source": "jakarta.validation.constraints.Size",
+          "specifiers": [
+            "Size"
+          ]
+        },
+        {
+          "source": "lombok.AllArgsConstructor",
+          "specifiers": [
+            "AllArgsConstructor"
+          ]
+        },
+        {
+          "source": "lombok.Getter",
+          "specifiers": [
+            "Getter"
+          ]
+        },
+        {
+          "source": "lombok.NoArgsConstructor",
+          "specifiers": [
+            "NoArgsConstructor"
+          ]
+        },
+        {
+          "source": "lombok.Setter",
+          "specifiers": [
+            "Setter"
+          ]
+        },
+        {
+          "source": "java.math.BigDecimal",
+          "specifiers": [
+            "BigDecimal"
+          ]
+        },
+        {
+          "source": "java.time.LocalDate",
+          "specifiers": [
+            "LocalDate"
+          ]
+        }
+      ],
+      "exports": [
+        "BookDTO"
+      ],
+      "totalLines": 44,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/entity/AuditableEntity.java": {
+      "filePath": "src/main/java/com/example/library/entity/AuditableEntity.java",
+      "contentHash": "f2ae6d4ba7057496e2aae58d3d05247a888701a8bb89ac4757832357f076d9f0",
+      "functions": [],
+      "classes": [
+        {
+          "name": "AuditableEntity",
+          "methods": [],
+          "properties": [
+            "createdDate",
+            "updatedTime",
+            "createdBy",
+            "updatedBy"
+          ],
+          "exported": true,
+          "lineCount": 18
+        }
+      ],
+      "imports": [
+        {
+          "source": "jakarta.persistence.MappedSuperclass",
+          "specifiers": [
+            "MappedSuperclass"
+          ]
+        },
+        {
+          "source": "lombok.Getter",
+          "specifiers": [
+            "Getter"
+          ]
+        },
+        {
+          "source": "lombok.Setter",
+          "specifiers": [
+            "Setter"
+          ]
+        },
+        {
+          "source": "org.hibernate.envers.Audited",
+          "specifiers": [
+            "Audited"
+          ]
+        },
+        {
+          "source": "org.springframework.data.annotation.CreatedBy",
+          "specifiers": [
+            "CreatedBy"
+          ]
+        },
+        {
+          "source": "org.springframework.data.annotation.CreatedDate",
+          "specifiers": [
+            "CreatedDate"
+          ]
+        },
+        {
+          "source": "org.springframework.data.annotation.LastModifiedBy",
+          "specifiers": [
+            "LastModifiedBy"
+          ]
+        },
+        {
+          "source": "org.springframework.data.annotation.LastModifiedDate",
+          "specifiers": [
+            "LastModifiedDate"
+          ]
+        },
+        {
+          "source": "java.time.LocalDate",
+          "specifiers": [
+            "LocalDate"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "AuditableEntity"
+      ],
+      "totalLines": 33,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/entity/AuthorEntity.java": {
+      "filePath": "src/main/java/com/example/library/entity/AuthorEntity.java",
+      "contentHash": "864628986c5210ad83aaac702682df4aadb2f896c73cbe7ff0ec2e855a25d689",
+      "functions": [],
+      "classes": [
+        {
+          "name": "AuthorEntity",
+          "methods": [],
+          "properties": [
+            "id",
+            "name",
+            "email",
+            "bio",
+            "books"
+          ],
+          "exported": true,
+          "lineCount": 25
+        }
+      ],
+      "imports": [
+        {
+          "source": "jakarta.persistence",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "lombok.AllArgsConstructor",
+          "specifiers": [
+            "AllArgsConstructor"
+          ]
+        },
+        {
+          "source": "lombok.Getter",
+          "specifiers": [
+            "Getter"
+          ]
+        },
+        {
+          "source": "lombok.NoArgsConstructor",
+          "specifiers": [
+            "NoArgsConstructor"
+          ]
+        },
+        {
+          "source": "lombok.Setter",
+          "specifiers": [
+            "Setter"
+          ]
+        },
+        {
+          "source": "org.hibernate.envers.Audited",
+          "specifiers": [
+            "Audited"
+          ]
+        },
+        {
+          "source": "org.springframework.data.jpa.domain.support.AuditingEntityListener",
+          "specifiers": [
+            "AuditingEntityListener"
+          ]
+        },
+        {
+          "source": "java.util.ArrayList",
+          "specifiers": [
+            "ArrayList"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "AuthorEntity"
+      ],
+      "totalLines": 40,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/entity/BookEntity.java": {
+      "filePath": "src/main/java/com/example/library/entity/BookEntity.java",
+      "contentHash": "0fd92a6583febe98ce8fb16aa0f4e2e715f2ceceec62a740c231cf682746d2a9",
+      "functions": [],
+      "classes": [
+        {
+          "name": "BookEntity",
+          "methods": [],
+          "properties": [
+            "id",
+            "title",
+            "isbn",
+            "publishedDate",
+            "price",
+            "author"
+          ],
+          "exported": true,
+          "lineCount": 30
+        }
+      ],
+      "imports": [
+        {
+          "source": "jakarta.persistence",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "lombok.AllArgsConstructor",
+          "specifiers": [
+            "AllArgsConstructor"
+          ]
+        },
+        {
+          "source": "lombok.Getter",
+          "specifiers": [
+            "Getter"
+          ]
+        },
+        {
+          "source": "lombok.NoArgsConstructor",
+          "specifiers": [
+            "NoArgsConstructor"
+          ]
+        },
+        {
+          "source": "lombok.Setter",
+          "specifiers": [
+            "Setter"
+          ]
+        },
+        {
+          "source": "org.hibernate.envers.Audited",
+          "specifiers": [
+            "Audited"
+          ]
+        },
+        {
+          "source": "org.springframework.data.jpa.domain.support.AuditingEntityListener",
+          "specifiers": [
+            "AuditingEntityListener"
+          ]
+        },
+        {
+          "source": "java.math.BigDecimal",
+          "specifiers": [
+            "BigDecimal"
+          ]
+        },
+        {
+          "source": "java.time.LocalDate",
+          "specifiers": [
+            "LocalDate"
+          ]
+        }
+      ],
+      "exports": [
+        "BookEntity"
+      ],
+      "totalLines": 45,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/repository/AuthorRepository.java": {
+      "filePath": "src/main/java/com/example/library/repository/AuthorRepository.java",
+      "contentHash": "768b01526205bcbb7a6a383e1cdc60093a06f53a3a92953ce9c4421cde8a6b7b",
+      "functions": [],
+      "classes": [
+        {
+          "name": "AuthorRepository",
+          "methods": [
+            "findByNameContainingIgnoreCase"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 5
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.example.library.entity.AuthorEntity",
+          "specifiers": [
+            "AuthorEntity"
+          ]
+        },
+        {
+          "source": "com.example.library.entity.BookEntity",
+          "specifiers": [
+            "BookEntity"
+          ]
+        },
+        {
+          "source": "org.springframework.data.jpa.repository.JpaRepository",
+          "specifiers": [
+            "JpaRepository"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Repository",
+          "specifiers": [
+            "Repository"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "AuthorRepository"
+      ],
+      "totalLines": 14,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/example/library/repository/BookRepository.java": {
+      "filePath": "src/main/java/com/example/library/repository/BookRepository.java",
+      "contentHash": "e3a01f0c3a92ba7840e5e2cf50a66be60ba60df48f9758d5eec7044b694310cf",
+      "functions": [],
+      "classes": [
+        {
+          "name": "BookRepository",
+          "methods": [
+            "findByTitleContainingIgnoreCase",
+            "findByPublishedDateAfter",
+            "findByAuthorId",
+            "existsByAuthorId"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 8
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.example.library.entity.BookEntity",
+          "specifiers": [
+            "BookEntity"
+          ]
+        },
+        {
+          "source": "org.springframework.data.jpa.repository.JpaRepository",
+          "specifiers": [
+            "JpaRepository"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Repository",
+          "specifiers": [
+            "Repository"
+          ]
+        },
+        {
+          "source": "java.time.LocalDate",
+          "specifiers": [
+            "LocalDate"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "BookRepository"
+      ],
+      "totalLines": 18,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/resources/application.properties": {
+      "filePath": "src/main/resources/application.properties",
+      "contentHash": "0f52c8dfb2f92333025d83cb939e0f5f88dee834d68e2be37776b9422d4c75e4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 18,
+      "hasStructuralAnalysis": false
+    },
+    "src/test/java/com/example/library/LibraryManagementApplicationTests.java": {
+      "filePath": "src/test/java/com/example/library/LibraryManagementApplicationTests.java",
+      "contentHash": "a2d5babb9ebafbb4b1427448714509b22083704522bb6715504504aa898cfb73",
+      "functions": [
+        {
+          "name": "contextLoads",
+          "params": [],
+          "returnType": "void",
+          "exported": false,
+          "lineCount": 3
+        }
+      ],
+      "classes": [
+        {
+          "name": "LibraryManagementApplicationTests",
+          "methods": [
+            "contextLoads"
+          ],
+          "properties": [],
+          "exported": false,
+          "lineCount": 8
+        }
+      ],
+      "imports": [
+        {
+          "source": "org.junit.jupiter.api.Test",
+          "specifiers": [
+            "Test"
+          ]
+        },
+        {
+          "source": "org.springframework.boot.test.context.SpringBootTest",
+          "specifiers": [
+            "SpringBootTest"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

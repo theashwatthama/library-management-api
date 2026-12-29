@@ -1,0 +1,195 @@
+{
+    "files":  {
+                  "src/main/java/com/example/library/entity/BookEntity.java":  {
+                                                                                   "sections":  [
+
+                                                                                                ],
+                                                                                   "tourOrder":  5,
+                                                                                   "overview":  "JPA entity mapping the books table with auditing support and a many-to-one relationship to AuthorEntity."
+                                                                               },
+                  ".gitattributes":  {
+                                         "overview":  "Git attributes configuration enforcing consistent line endings across platforms.",
+                                         "sections":  [
+
+                                                      ]
+                                     },
+                  "src/main/java/com/example/library/Controller/AuthorController.java":  {
+                                                                                             "sections":  [
+
+                                                                                                          ],
+                                                                                             "tourOrder":  3,
+                                                                                             "overview":  "REST controller handling CRUD and name-search endpoints for library authors."
+                                                                                         },
+                  "src/main/java/com/example/library/advices/ApiResponse.java":  {
+                                                                                     "sections":  [
+
+                                                                                                  ],
+                                                                                     "tourOrder":  6,
+                                                                                     "overview":  "Generic API response envelope wrapping data, error details, and timestamp for all endpoints."
+                                                                                 },
+                  "src/main/java/com/example/library/Controller/BookController.java":  {
+                                                                                           "sections":  [
+
+                                                                                                        ],
+                                                                                           "tourOrder":  3,
+                                                                                           "overview":  "REST controller exposing endpoints for creating, querying, updating, deleting, and assigning authors to books."
+                                                                                       },
+                  "mvnw.cmd":  {
+                                   "overview":  "Windows batch wrapper script for running Maven builds without a pre-installed Maven binary.",
+                                   "sections":  [
+
+                                                ]
+                               },
+                  "src/main/java/com/example/library/advices/GlobalExceptionHandler.java":  {
+                                                                                                "sections":  [
+
+                                                                                                             ],
+                                                                                                "tourOrder":  6,
+                                                                                                "overview":  "Global @RestControllerAdvice translating validation, not-found, data-integrity, and server exceptions into ApiResponse errors."
+                                                                                            },
+                  "src/main/java/com/example/library/Config/AppConfig.java":  {
+                                                                                  "sections":  [
+
+                                                                                               ],
+                                                                                  "tourOrder":  2,
+                                                                                  "overview":  "Spring configuration class defining ModelMapper and JPA AuditorAware bean providers."
+                                                                              },
+                  "src/test/java/com/example/library/LibraryManagementApplicationTests.java":  {
+                                                                                                   "overview":  "Spring Boot integration smoke test verifying that the application context loads cleanly.",
+                                                                                                   "sections":  [
+
+                                                                                                                ]
+                                                                                               },
+                  "src/main/java/com/example/library/dto/BookDTO.java":  {
+                                                                             "sections":  [
+
+                                                                                          ],
+                                                                             "tourOrder":  3,
+                                                                             "overview":  "Data Transfer Object for book requests and responses with Jakarta Bean Validation constraints."
+                                                                         },
+                  "src/main/java/com/example/library/Service/BookService.java":  {
+                                                                                     "sections":  [
+
+                                                                                                  ],
+                                                                                     "tourOrder":  4,
+                                                                                     "overview":  "Service layer implementing book business logic, DTO-to-entity mapping, author assignment, and repository queries."
+                                                                                 },
+                  "src/main/java/com/example/library/LibraryManagementApplication.java":  {
+                                                                                              "sections":  [
+
+                                                                                                           ],
+                                                                                              "tourOrder":  2,
+                                                                                              "overview":  "Main Spring Boot application entry point enabling JPA auditing and bootstrapping the context."
+                                                                                          },
+                  "src/main/java/com/example/library/repository/BookRepository.java":  {
+                                                                                           "sections":  [
+
+                                                                                                        ],
+                                                                                           "tourOrder":  5,
+                                                                                           "overview":  "Spring Data JPA repository providing derived queries for searching books by title, publication date, and author."
+                                                                                       },
+                  "src/main/resources/application.properties":  {
+                                                                    "sections":  [
+
+                                                                                 ],
+                                                                    "tourOrder":  2,
+                                                                    "overview":  "Spring Boot runtime configuration for MySQL datasource, Hibernate JPA settings, and Actuator endpoints."
+                                                                },
+                  "mvnw":  {
+                               "overview":  "Unix shell wrapper script for executing Maven builds reproducibly.",
+                               "sections":  [
+
+                                            ]
+                           },
+                  "pom.xml":  {
+                                  "sections":  [
+
+                                               ],
+                                  "tourOrder":  1,
+                                  "overview":  "Maven project descriptor configuring Spring Boot 4.1.1, Java 21, Spring Data JPA, MySQL, Lombok, ModelMapper, and Envers."
+                              },
+                  "src/main/java/com/example/library/advices/ResourceNotFoundException.java":  {
+                                                                                                   "overview":  "Custom runtime exception thrown when a requested book or author resource cannot be found.",
+                                                                                                   "sections":  [
+
+                                                                                                                ]
+                                                                                               },
+                  "src/main/java/com/example/library/advices/ApiError.java":  {
+                                                                                  "sections":  [
+
+                                                                                               ],
+                                                                                  "tourOrder":  6,
+                                                                                  "overview":  "Model representing structured API error payloads with HTTP status, message, and sub-errors."
+                                                                              },
+                  "src/main/java/com/example/library/advices/GlobalResponseHandler.java":  {
+                                                                                               "sections":  [
+
+                                                                                                            ],
+                                                                                               "tourOrder":  6,
+                                                                                               "overview":  "ResponseBodyAdvice wrapping controller return values into the standard ApiResponse envelope."
+                                                                                           },
+                  "src/main/java/com/example/library/Service/AuthorService.java":  {
+                                                                                       "sections":  [
+
+                                                                                                    ],
+                                                                                       "tourOrder":  4,
+                                                                                       "overview":  "Service layer managing author CRUD operations, name search, and deletion constraints when books exist."
+                                                                                   },
+                  "src/main/java/com/example/library/Controller/AuditComntroller.java":  {
+                                                                                             "sections":  [
+
+                                                                                                          ],
+                                                                                             "tourOrder":  3,
+                                                                                             "overview":  "REST controller using Hibernate Envers AuditReader to retrieve historical revisions of author entities."
+                                                                                         },
+                  "src/main/java/com/example/library/entity/AuditableEntity.java":  {
+                                                                                        "sections":  [
+
+                                                                                                     ],
+                                                                                        "tourOrder":  5,
+                                                                                        "overview":  "MappedSuperclass providing createdDate, updatedDate, createdBy, and updatedBy audit fields for JPA entities."
+                                                                                    },
+                  "README.md":  {
+                                    "sections":  [
+
+                                                 ],
+                                    "tourOrder":  1,
+                                    "overview":  "Project documentation covering overview, features, tech stack, layered architecture, and database ER diagram."
+                                },
+                  "src/main/java/com/example/library/dto/AuthorDTO.java":  {
+                                                                               "sections":  [
+
+                                                                                            ],
+                                                                               "tourOrder":  3,
+                                                                               "overview":  "Data Transfer Object for author payloads with validation rules and nested book references."
+                                                                           },
+                  "src/main/java/com/example/library/auth/AuditorAwareImpl.java":  {
+                                                                                       "overview":  "Spring Data AuditorAware implementation supplying the current auditor identity for entity audit fields.",
+                                                                                       "sections":  [
+
+                                                                                                    ]
+                                                                                   },
+                  ".mvn/wrapper/maven-wrapper.properties":  {
+                                                                "overview":  "Maven wrapper properties specifying the distribution URL and wrapper version.",
+                                                                "sections":  [
+
+                                                                             ]
+                                                            },
+                  "src/main/java/com/example/library/entity/AuthorEntity.java":  {
+                                                                                     "sections":  [
+
+                                                                                                  ],
+                                                                                     "tourOrder":  5,
+                                                                                     "overview":  "JPA entity representing authors with Hibernate Envers auditing and a one-to-many relationship to books."
+                                                                                 },
+                  "src/main/java/com/example/library/repository/AuthorRepository.java":  {
+                                                                                             "sections":  [
+
+                                                                                                          ],
+                                                                                             "tourOrder":  5,
+                                                                                             "overview":  "Spring Data JPA repository for author persistence and case-insensitive name search."
+                                                                                         }
+              },
+    "generatedAt":  "2026-12-07T13:27:39Z",
+    "version":  1
+}

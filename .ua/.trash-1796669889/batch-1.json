@@ -1,0 +1,358 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/main/java/com/example/library/Controller/BookController.java",
+      "type": "file",
+      "name": "BookController.java",
+      "filePath": "src/main/java/com/example/library/Controller/BookController.java",
+      "summary": "REST controller exposing endpoints for creating, querying, updating, deleting, and assigning authors to books.",
+      "tags": [
+        "api-handler",
+        "rest-controller",
+        "books"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/Controller/BookController.java:BookController",
+      "type": "class",
+      "name": "BookController",
+      "filePath": "src/main/java/com/example/library/Controller/BookController.java",
+      "lineRange": [
+        13,
+        78
+      ],
+      "summary": "BookController class in BookController.java.",
+      "tags": [
+        "api-handler",
+        "rest-controller",
+        "books"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/Service/BookService.java",
+      "type": "file",
+      "name": "BookService.java",
+      "filePath": "src/main/java/com/example/library/Service/BookService.java",
+      "summary": "Service layer implementing book business logic, DTO-to-entity mapping, author assignment, and repository queries.",
+      "tags": [
+        "service",
+        "business-logic",
+        "books"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/Service/BookService.java:BookService",
+      "type": "class",
+      "name": "BookService",
+      "filePath": "src/main/java/com/example/library/Service/BookService.java",
+      "lineRange": [
+        16,
+        113
+      ],
+      "summary": "BookService class in BookService.java.",
+      "tags": [
+        "service",
+        "business-logic",
+        "books"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/example/library/Service/BookService.java:createBook",
+      "type": "function",
+      "name": "createBook",
+      "filePath": "src/main/java/com/example/library/Service/BookService.java",
+      "lineRange": [
+        28,
+        39
+      ],
+      "summary": "Method createBook in BookService.java.",
+      "tags": [
+        "service",
+        "business-logic",
+        "books"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/example/library/Service/BookService.java:assignAuthor",
+      "type": "function",
+      "name": "assignAuthor",
+      "filePath": "src/main/java/com/example/library/Service/BookService.java",
+      "lineRange": [
+        77,
+        90
+      ],
+      "summary": "Method assignAuthor in BookService.java.",
+      "tags": [
+        "service",
+        "business-logic",
+        "books"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/dto/BookDTO.java",
+      "type": "file",
+      "name": "BookDTO.java",
+      "filePath": "src/main/java/com/example/library/dto/BookDTO.java",
+      "summary": "Data Transfer Object for book requests and responses with Jakarta Bean Validation constraints.",
+      "tags": [
+        "data-model",
+        "dto",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/dto/BookDTO.java:BookDTO",
+      "type": "class",
+      "name": "BookDTO",
+      "filePath": "src/main/java/com/example/library/dto/BookDTO.java",
+      "lineRange": [
+        16,
+        43
+      ],
+      "summary": "BookDTO class in BookDTO.java.",
+      "tags": [
+        "data-model",
+        "dto",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/entity/BookEntity.java",
+      "type": "file",
+      "name": "BookEntity.java",
+      "filePath": "src/main/java/com/example/library/entity/BookEntity.java",
+      "summary": "JPA entity mapping the books table with auditing support and a many-to-one relationship to AuthorEntity.",
+      "tags": [
+        "data-model",
+        "jpa-entity",
+        "database"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/entity/BookEntity.java:BookEntity",
+      "type": "class",
+      "name": "BookEntity",
+      "filePath": "src/main/java/com/example/library/entity/BookEntity.java",
+      "lineRange": [
+        15,
+        44
+      ],
+      "summary": "BookEntity class in BookEntity.java.",
+      "tags": [
+        "data-model",
+        "jpa-entity",
+        "database"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/repository/BookRepository.java",
+      "type": "file",
+      "name": "BookRepository.java",
+      "filePath": "src/main/java/com/example/library/repository/BookRepository.java",
+      "summary": "Spring Data JPA repository providing derived queries for searching books by title, publication date, and author.",
+      "tags": [
+        "repository",
+        "data-access",
+        "jpa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/repository/BookRepository.java:BookRepository",
+      "type": "class",
+      "name": "BookRepository",
+      "filePath": "src/main/java/com/example/library/repository/BookRepository.java",
+      "lineRange": [
+        10,
+        17
+      ],
+      "summary": "BookRepository class in BookRepository.java.",
+      "tags": [
+        "repository",
+        "data-access",
+        "jpa"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/main/java/com/example/library/Controller/BookController.java",
+      "target": "file:src/main/java/com/example/library/Service/BookService.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/BookController.java",
+      "target": "file:src/main/java/com/example/library/dto/BookDTO.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/BookController.java",
+      "target": "class:src/main/java/com/example/library/Controller/BookController.java:BookController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/BookController.java",
+      "target": "class:src/main/java/com/example/library/Controller/BookController.java:BookController",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "file:src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "file:src/main/java/com/example/library/dto/BookDTO.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "file:src/main/java/com/example/library/entity/AuthorEntity.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "file:src/main/java/com/example/library/entity/BookEntity.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "file:src/main/java/com/example/library/repository/AuthorRepository.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "file:src/main/java/com/example/library/repository/BookRepository.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "class:src/main/java/com/example/library/Service/BookService.java:BookService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "class:src/main/java/com/example/library/Service/BookService.java:BookService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "function:src/main/java/com/example/library/Service/BookService.java:createBook",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "function:src/main/java/com/example/library/Service/BookService.java:assignAuthor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/dto/BookDTO.java",
+      "target": "class:src/main/java/com/example/library/dto/BookDTO.java:BookDTO",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/dto/BookDTO.java",
+      "target": "class:src/main/java/com/example/library/dto/BookDTO.java:BookDTO",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/entity/BookEntity.java",
+      "target": "class:src/main/java/com/example/library/entity/BookEntity.java:BookEntity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/entity/BookEntity.java",
+      "target": "class:src/main/java/com/example/library/entity/BookEntity.java:BookEntity",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/repository/BookRepository.java",
+      "target": "file:src/main/java/com/example/library/entity/BookEntity.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/repository/BookRepository.java",
+      "target": "class:src/main/java/com/example/library/repository/BookRepository.java:BookRepository",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/repository/BookRepository.java",
+      "target": "class:src/main/java/com/example/library/repository/BookRepository.java:BookRepository",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/BookController.java",
+      "target": "file:src/main/java/com/example/library/Service/BookService.java",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Service/BookService.java",
+      "target": "file:src/main/java/com/example/library/repository/BookRepository.java",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/main/java/com/example/library/entity/BookEntity.java:BookEntity",
+      "target": "class:src/main/java/com/example/library/entity/AuditableEntity.java:AuditableEntity",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

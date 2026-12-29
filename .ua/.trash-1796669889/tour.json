@@ -1,0 +1,65 @@
+[
+  {
+    "order": 1,
+    "title": "Project Overview & Build Setup",
+    "description": "Start with the README and Maven pom.xml to understand the library management API's features, tech stack, and dependencies.",
+    "nodeIds": [
+      "document:README.md",
+      "config:pom.xml"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "Application Bootstrap & Configuration",
+    "description": "See how Spring Boot initializes with JPA auditing, ModelMapper, and MySQL connection properties.",
+    "nodeIds": [
+      "file:src/main/java/com/example/library/LibraryManagementApplication.java",
+      "file:src/main/java/com/example/library/Config/AppConfig.java",
+      "config:src/main/resources/application.properties"
+    ]
+  },
+  {
+    "order": 3,
+    "title": "REST Controllers & DTO Contracts",
+    "description": "Explore the HTTP endpoints for books, authors, and Envers audit history along with validated DTO payloads.",
+    "nodeIds": [
+      "file:src/main/java/com/example/library/Controller/BookController.java",
+      "file:src/main/java/com/example/library/Controller/AuthorController.java",
+      "file:src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "file:src/main/java/com/example/library/dto/BookDTO.java",
+      "file:src/main/java/com/example/library/dto/AuthorDTO.java"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "Business Logic Services",
+    "description": "Review how BookService and AuthorService enforce domain rules, map DTOs to entities, and manage author-book relationships.",
+    "nodeIds": [
+      "file:src/main/java/com/example/library/Service/BookService.java",
+      "file:src/main/java/com/example/library/Service/AuthorService.java"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "JPA Entities, Auditing & Repositories",
+    "description": "Inspect the database schema, AuditableEntity superclass, and derived Spring Data JPA repository queries.",
+    "nodeIds": [
+      "file:src/main/java/com/example/library/entity/AuditableEntity.java",
+      "file:src/main/java/com/example/library/entity/AuthorEntity.java",
+      "file:src/main/java/com/example/library/entity/BookEntity.java",
+      "file:src/main/java/com/example/library/repository/AuthorRepository.java",
+      "file:src/main/java/com/example/library/repository/BookRepository.java"
+    ]
+  },
+  {
+    "order": 6,
+    "title": "Global Error & Response Handling",
+    "description": "See how GlobalExceptionHandler and GlobalResponseHandler wrap every API outcome in a uniform ApiResponse envelope.",
+    "nodeIds": [
+      "file:src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "file:src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "file:src/main/java/com/example/library/advices/ApiResponse.java",
+      "file:src/main/java/com/example/library/advices/ApiError.java"
+    ]
+  }
+]

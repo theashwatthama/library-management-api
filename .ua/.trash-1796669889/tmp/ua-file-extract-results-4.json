@@ -1,0 +1,178 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 1,
+  "filesSkipped": [
+    "mvnw.cmd",
+    "pom.xml"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 1,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 1
+    }
+  },
+  "results": [
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 318,
+      "nonEmptyLines": 249,
+      "sections": [
+        {
+          "heading": "📖 Overview",
+          "level": 2,
+          "line": 17
+        },
+        {
+          "heading": "✨ Features",
+          "level": 2,
+          "line": 23
+        },
+        {
+          "heading": "🛠️ Tech Stack",
+          "level": 2,
+          "line": 36
+        },
+        {
+          "heading": "🏗️ Architecture",
+          "level": 2,
+          "line": 50
+        },
+        {
+          "heading": "Project Structure",
+          "level": 3,
+          "line": 76
+        },
+        {
+          "heading": "🗄️ Database Design",
+          "level": 2,
+          "line": 90
+        },
+        {
+          "heading": "🚀 Getting Started",
+          "level": 2,
+          "line": 113
+        },
+        {
+          "heading": "Prerequisites",
+          "level": 3,
+          "line": 115
+        },
+        {
+          "heading": "1. Clone the repository",
+          "level": 3,
+          "line": 121
+        },
+        {
+          "heading": "2. Create the database",
+          "level": 3,
+          "line": 128
+        },
+        {
+          "heading": "3. Configure environment variables",
+          "level": 3,
+          "line": 134
+        },
+        {
+          "heading": "4. Run the application",
+          "level": 3,
+          "line": 157
+        },
+        {
+          "heading": "📡 API Reference",
+          "level": 2,
+          "line": 171
+        },
+        {
+          "heading": "Books &nbsp;`/book`",
+          "level": 3,
+          "line": 173
+        },
+        {
+          "heading": "Authors &nbsp;`/author`",
+          "level": 3,
+          "line": 187
+        },
+        {
+          "heading": "Example: create a book",
+          "level": 3,
+          "line": 198
+        },
+        {
+          "heading": "Example: create an author",
+          "level": 3,
+          "line": 229
+        },
+        {
+          "heading": "Validation rules",
+          "level": 3,
+          "line": 239
+        },
+        {
+          "heading": "Error handling",
+          "level": 3,
+          "line": 252
+        },
+        {
+          "heading": "📸 Screenshots",
+          "level": 2,
+          "line": 278
+        },
+        {
+          "heading": "Get all books",
+          "level": 3,
+          "line": 280
+        },
+        {
+          "heading": "Create a book",
+          "level": 3,
+          "line": 283
+        },
+        {
+          "heading": "Validation error",
+          "level": 3,
+          "line": 286
+        },
+        {
+          "heading": "Search books by title",
+          "level": 3,
+          "line": 289
+        },
+        {
+          "heading": "Delete a book (`204 No Content`)",
+          "level": 3,
+          "line": 292
+        },
+        {
+          "heading": "🗺️ Roadmap",
+          "level": 2,
+          "line": 295
+        },
+        {
+          "heading": "🤝 Contributing",
+          "level": 2,
+          "line": 305
+        },
+        {
+          "heading": "👤 Author",
+          "level": 2,
+          "line": 309
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 28
+      }
+    }
+  ]
+}

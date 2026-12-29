@@ -1,0 +1,65 @@
+[
+  {
+    "id": "layer:api-controllers",
+    "name": "API & Controllers",
+    "description": "REST controllers and DTOs handling HTTP requests, input validation, and audit revision queries.",
+    "nodeIds": [
+      "file:src/main/java/com/example/library/Controller/BookController.java",
+      "file:src/main/java/com/example/library/Controller/AuthorController.java",
+      "file:src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "file:src/main/java/com/example/library/dto/BookDTO.java",
+      "file:src/main/java/com/example/library/dto/AuthorDTO.java"
+    ]
+  },
+  {
+    "id": "layer:business-services",
+    "name": "Business Services",
+    "description": "Service layer encapsulating domain rules, DTO-to-entity mapping, and transaction orchestration.",
+    "nodeIds": [
+      "file:src/main/java/com/example/library/Service/BookService.java",
+      "file:src/main/java/com/example/library/Service/AuthorService.java"
+    ]
+  },
+  {
+    "id": "layer:persistence-data",
+    "name": "Persistence & Data Model",
+    "description": "JPA entities, auditable base class, and Spring Data JPA repositories for MySQL persistence.",
+    "nodeIds": [
+      "file:src/main/java/com/example/library/entity/BookEntity.java",
+      "file:src/main/java/com/example/library/entity/AuthorEntity.java",
+      "file:src/main/java/com/example/library/entity/AuditableEntity.java",
+      "file:src/main/java/com/example/library/repository/BookRepository.java",
+      "file:src/main/java/com/example/library/repository/AuthorRepository.java"
+    ]
+  },
+  {
+    "id": "layer:cross-cutting-advices",
+    "name": "Cross-Cutting & Configuration",
+    "description": "Application entry point, Spring configuration, auditing provider, global exception/response handlers, and runtime properties.",
+    "nodeIds": [
+      "file:src/main/java/com/example/library/LibraryManagementApplication.java",
+      "file:src/main/java/com/example/library/Config/AppConfig.java",
+      "file:src/main/java/com/example/library/auth/AuditorAwareImpl.java",
+      "file:src/main/java/com/example/library/advices/ApiError.java",
+      "file:src/main/java/com/example/library/advices/ApiResponse.java",
+      "file:src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+      "file:src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+      "file:src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+      "config:src/main/resources/application.properties"
+    ]
+  },
+  {
+    "id": "layer:build-docs-tests",
+    "name": "Build, Docs & Tests",
+    "description": "Maven build configuration, wrapper scripts, project documentation, and Spring Boot integration tests.",
+    "nodeIds": [
+      "document:README.md",
+      "config:pom.xml",
+      "config:.mvn/wrapper/maven-wrapper.properties",
+      "file:mvnw",
+      "file:mvnw.cmd",
+      "file:.gitattributes",
+      "file:src/test/java/com/example/library/LibraryManagementApplicationTests.java"
+    ]
+  }
+]

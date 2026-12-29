@@ -1,0 +1,860 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 5,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 5,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 5,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "src/main/java/com/example/library/Controller/BookController.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 78,
+      "nonEmptyLines": 63,
+      "functions": [
+        {
+          "name": "BookController",
+          "startLine": 19,
+          "endLine": 21,
+          "params": [
+            "bookService"
+          ]
+        },
+        {
+          "name": "createABook",
+          "startLine": 23,
+          "endLine": 27,
+          "params": [
+            "bookDTO"
+          ]
+        },
+        {
+          "name": "getAllBooks",
+          "startLine": 29,
+          "endLine": 33,
+          "params": []
+        },
+        {
+          "name": "getBookById",
+          "startLine": 35,
+          "endLine": 39,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "updateBook",
+          "startLine": 41,
+          "endLine": 44,
+          "params": [
+            "id",
+            "bookDTO"
+          ]
+        },
+        {
+          "name": "deleteBookById",
+          "startLine": 46,
+          "endLine": 52,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "assignAuthor",
+          "startLine": 54,
+          "endLine": 60,
+          "params": [
+            "bookid",
+            "authorid"
+          ]
+        },
+        {
+          "name": "searchBookByTitle",
+          "startLine": 62,
+          "endLine": 66,
+          "params": [
+            "title"
+          ]
+        },
+        {
+          "name": "bookPublishedAfterDate",
+          "startLine": 68,
+          "endLine": 71,
+          "params": [
+            "date"
+          ]
+        },
+        {
+          "name": "getBooksByAuthor",
+          "startLine": 74,
+          "endLine": 77,
+          "params": [
+            "authorid"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BookController",
+          "startLine": 13,
+          "endLine": 78,
+          "methods": [
+            "BookController",
+            "createABook",
+            "getAllBooks",
+            "getBookById",
+            "updateBook",
+            "deleteBookById",
+            "assignAuthor",
+            "searchBookByTitle",
+            "bookPublishedAfterDate",
+            "getBooksByAuthor"
+          ],
+          "properties": [
+            "bookService"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BookController",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "deleteBookById",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "BookController",
+          "line": 13,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createABook",
+          "callee": "bookService.createBook",
+          "lineNumber": 25
+        },
+        {
+          "caller": "createABook",
+          "callee": "ResponseEntity.status(HttpStatus.CREATED).body",
+          "lineNumber": 26
+        },
+        {
+          "caller": "createABook",
+          "callee": "ResponseEntity.status",
+          "lineNumber": 26
+        },
+        {
+          "caller": "getAllBooks",
+          "callee": "bookService.getAll",
+          "lineNumber": 31
+        },
+        {
+          "caller": "getAllBooks",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 32
+        },
+        {
+          "caller": "getBookById",
+          "callee": "bookService.getBookById",
+          "lineNumber": 37
+        },
+        {
+          "caller": "getBookById",
+          "callee": "ResponseEntity.status(HttpStatus.FOUND).body",
+          "lineNumber": 38
+        },
+        {
+          "caller": "getBookById",
+          "callee": "ResponseEntity.status",
+          "lineNumber": 38
+        },
+        {
+          "caller": "updateBook",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 43
+        },
+        {
+          "caller": "updateBook",
+          "callee": "bookService.updateBook",
+          "lineNumber": 43
+        },
+        {
+          "caller": "deleteBookById",
+          "callee": "bookService.deleteBook",
+          "lineNumber": 48
+        },
+        {
+          "caller": "deleteBookById",
+          "callee": "ResponseEntity.noContent().build",
+          "lineNumber": 50
+        },
+        {
+          "caller": "deleteBookById",
+          "callee": "ResponseEntity.noContent",
+          "lineNumber": 50
+        },
+        {
+          "caller": "deleteBookById",
+          "callee": "ResponseEntity.notFound().build",
+          "lineNumber": 51
+        },
+        {
+          "caller": "deleteBookById",
+          "callee": "ResponseEntity.notFound",
+          "lineNumber": 51
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "bookService.assignAuthor",
+          "lineNumber": 58
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 59
+        },
+        {
+          "caller": "searchBookByTitle",
+          "callee": "bookService.searchBookByTitle",
+          "lineNumber": 64
+        },
+        {
+          "caller": "searchBookByTitle",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 65
+        },
+        {
+          "caller": "bookPublishedAfterDate",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 70
+        },
+        {
+          "caller": "bookPublishedAfterDate",
+          "callee": "bookService.findByPublishedAfter",
+          "lineNumber": 70
+        },
+        {
+          "caller": "getBooksByAuthor",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 76
+        },
+        {
+          "caller": "getBooksByAuthor",
+          "callee": "bookService.findByAuthorId",
+          "lineNumber": 76
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 3,
+        "functionCount": 10,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/Service/BookService.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 113,
+      "nonEmptyLines": 93,
+      "functions": [
+        {
+          "name": "BookService",
+          "startLine": 22,
+          "endLine": 26,
+          "params": [
+            "bookRepository",
+            "modelMapper",
+            "authorRepository"
+          ]
+        },
+        {
+          "name": "createBook",
+          "startLine": 28,
+          "endLine": 39,
+          "params": [
+            "bookDTO"
+          ]
+        },
+        {
+          "name": "getAll",
+          "startLine": 41,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "getBookById",
+          "startLine": 48,
+          "endLine": 53,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "updateBook",
+          "startLine": 55,
+          "endLine": 61,
+          "params": [
+            "id",
+            "bookDTO"
+          ]
+        },
+        {
+          "name": "isExists",
+          "startLine": 63,
+          "endLine": 68,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "deleteBook",
+          "startLine": 70,
+          "endLine": 75,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "assignAuthor",
+          "startLine": 77,
+          "endLine": 90,
+          "params": [
+            "authorId",
+            "bookId"
+          ]
+        },
+        {
+          "name": "searchBookByTitle",
+          "startLine": 92,
+          "endLine": 97,
+          "params": [
+            "title"
+          ]
+        },
+        {
+          "name": "findByPublishedAfter",
+          "startLine": 99,
+          "endLine": 104,
+          "params": [
+            "date"
+          ]
+        },
+        {
+          "name": "findByAuthorId",
+          "startLine": 106,
+          "endLine": 111,
+          "params": [
+            "id"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BookService",
+          "startLine": 16,
+          "endLine": 113,
+          "methods": [
+            "BookService",
+            "createBook",
+            "getAll",
+            "getBookById",
+            "updateBook",
+            "isExists",
+            "deleteBook",
+            "assignAuthor",
+            "searchBookByTitle",
+            "findByPublishedAfter",
+            "findByAuthorId"
+          ],
+          "properties": [
+            "bookRepository",
+            "modelMapper",
+            "authorRepository"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BookService",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "createBook",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "getAll",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "getBookById",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "updateBook",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "isExists",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "deleteBook",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "assignAuthor",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "searchBookByTitle",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "findByPublishedAfter",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "findByAuthorId",
+          "line": 106,
+          "isDefault": false
+        },
+        {
+          "name": "BookService",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createBook",
+          "callee": "modelMapper.map",
+          "lineNumber": 29
+        },
+        {
+          "caller": "createBook",
+          "callee": "authorRepository\r\n                .findById(bookDTO.getAuthorId()).orElseThrow",
+          "lineNumber": 31
+        },
+        {
+          "caller": "createBook",
+          "callee": "authorRepository.findById",
+          "lineNumber": 31
+        },
+        {
+          "caller": "createBook",
+          "callee": "bookDTO.getAuthorId",
+          "lineNumber": 32
+        },
+        {
+          "caller": "createBook",
+          "callee": "new ResourceNotFoundException",
+          "lineNumber": 34
+        },
+        {
+          "caller": "createBook",
+          "callee": "bookDTO.getAuthorId",
+          "lineNumber": 34
+        },
+        {
+          "caller": "createBook",
+          "callee": "bookEntity.setAuthor",
+          "lineNumber": 36
+        },
+        {
+          "caller": "createBook",
+          "callee": "bookRepository.save",
+          "lineNumber": 37
+        },
+        {
+          "caller": "createBook",
+          "callee": "modelMapper.map",
+          "lineNumber": 38
+        },
+        {
+          "caller": "getAll",
+          "callee": "bookRepository.findAll",
+          "lineNumber": 42
+        },
+        {
+          "caller": "getAll",
+          "callee": "books.stream()\r\n                .map(book -> modelMapper.map(book,BookDTO.class)).collect",
+          "lineNumber": 43
+        },
+        {
+          "caller": "getAll",
+          "callee": "books.stream().map",
+          "lineNumber": 43
+        },
+        {
+          "caller": "getAll",
+          "callee": "books.stream",
+          "lineNumber": 43
+        },
+        {
+          "caller": "getAll",
+          "callee": "modelMapper.map",
+          "lineNumber": 44
+        },
+        {
+          "caller": "getAll",
+          "callee": "Collectors.toList",
+          "lineNumber": 45
+        },
+        {
+          "caller": "getBookById",
+          "callee": "bookRepository.findById(id)\r\n                .map(BookEntity->modelMapper\r\n                .map(BookEntity,BookDTO.class)).orElseThrow",
+          "lineNumber": 49
+        },
+        {
+          "caller": "getBookById",
+          "callee": "bookRepository.findById(id).map",
+          "lineNumber": 49
+        },
+        {
+          "caller": "getBookById",
+          "callee": "bookRepository.findById",
+          "lineNumber": 49
+        },
+        {
+          "caller": "getBookById",
+          "callee": "modelMapper.map",
+          "lineNumber": 50
+        },
+        {
+          "caller": "getBookById",
+          "callee": "new ResourceNotFoundException",
+          "lineNumber": 52
+        },
+        {
+          "caller": "updateBook",
+          "callee": "bookRepository.findById(id).orElseThrow",
+          "lineNumber": 56
+        },
+        {
+          "caller": "updateBook",
+          "callee": "bookRepository.findById",
+          "lineNumber": 56
+        },
+        {
+          "caller": "updateBook",
+          "callee": "new ResourceNotFoundException",
+          "lineNumber": 56
+        },
+        {
+          "caller": "updateBook",
+          "callee": "modelMapper.map",
+          "lineNumber": 57
+        },
+        {
+          "caller": "updateBook",
+          "callee": "existing.setId",
+          "lineNumber": 58
+        },
+        {
+          "caller": "updateBook",
+          "callee": "bookRepository.save",
+          "lineNumber": 59
+        },
+        {
+          "caller": "updateBook",
+          "callee": "modelMapper.map",
+          "lineNumber": 60
+        },
+        {
+          "caller": "isExists",
+          "callee": "bookRepository.existsById",
+          "lineNumber": 64
+        },
+        {
+          "caller": "isExists",
+          "callee": "new ResourceNotFoundException",
+          "lineNumber": 66
+        },
+        {
+          "caller": "deleteBook",
+          "callee": "isExists",
+          "lineNumber": 71
+        },
+        {
+          "caller": "deleteBook",
+          "callee": "bookRepository.deleteById",
+          "lineNumber": 72
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "bookRepository\r\n                .findById(bookId).orElseThrow",
+          "lineNumber": 78
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "bookRepository.findById",
+          "lineNumber": 78
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "new ResourceNotFoundException",
+          "lineNumber": 80
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "authorRepository\r\n                .findById(authorId).orElseThrow",
+          "lineNumber": 82
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "authorRepository.findById",
+          "lineNumber": 82
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "new ResourceNotFoundException",
+          "lineNumber": 84
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "book.setAuthor",
+          "lineNumber": 86
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "bookRepository.save",
+          "lineNumber": 87
+        },
+        {
+          "caller": "assignAuthor",
+          "callee": "modelMapper.map",
+          "lineNumber": 89
+        },
+        {
+          "caller": "searchBookByTitle",
+          "callee": "bookRepository.findByTitleContainingIgnoreCase",
+          "lineNumber": 93
+        },
+        {
+          "caller": "searchBookByTitle",
+          "callee": "entity.stream()\r\n                .map(bookEntity-> modelMapper.map(bookEntity,BookDTO.class)).collect",
+          "lineNumber": 94
+        },
+        {
+          "caller": "searchBookByTitle",
+          "callee": "entity.stream().map",
+          "lineNumber": 94
+        },
+        {
+          "caller": "searchBookByTitle",
+          "callee": "entity.stream",
+          "lineNumber": 94
+        },
+        {
+          "caller": "searchBookByTitle",
+          "callee": "modelMapper.map",
+          "lineNumber": 95
+        },
+        {
+          "caller": "searchBookByTitle",
+          "callee": "Collectors.toList",
+          "lineNumber": 96
+        },
+        {
+          "caller": "findByPublishedAfter",
+          "callee": "bookRepository.findByPublishedDateAfter",
+          "lineNumber": 100
+        },
+        {
+          "caller": "findByPublishedAfter",
+          "callee": "entity.stream()\r\n               .map(bookEntity -> modelMapper.map(bookEntity,BookDTO.class)).collect",
+          "lineNumber": 101
+        },
+        {
+          "caller": "findByPublishedAfter",
+          "callee": "entity.stream().map",
+          "lineNumber": 101
+        },
+        {
+          "caller": "findByPublishedAfter",
+          "callee": "entity.stream",
+          "lineNumber": 101
+        },
+        {
+          "caller": "findByPublishedAfter",
+          "callee": "modelMapper.map",
+          "lineNumber": 102
+        },
+        {
+          "caller": "findByPublishedAfter",
+          "callee": "Collectors.toList",
+          "lineNumber": 103
+        },
+        {
+          "caller": "findByAuthorId",
+          "callee": "bookRepository.findByAuthorId",
+          "lineNumber": 107
+        },
+        {
+          "caller": "findByAuthorId",
+          "callee": "entity.stream()\r\n                .map(bookEntity -> modelMapper.map(bookEntity,BookDTO.class)).collect",
+          "lineNumber": 108
+        },
+        {
+          "caller": "findByAuthorId",
+          "callee": "entity.stream().map",
+          "lineNumber": 108
+        },
+        {
+          "caller": "findByAuthorId",
+          "callee": "entity.stream",
+          "lineNumber": 108
+        },
+        {
+          "caller": "findByAuthorId",
+          "callee": "modelMapper.map",
+          "lineNumber": 109
+        },
+        {
+          "caller": "findByAuthorId",
+          "callee": "Collectors.toList",
+          "lineNumber": 110
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 12,
+        "functionCount": 11,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/dto/BookDTO.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 31,
+      "classes": [
+        {
+          "name": "BookDTO",
+          "startLine": 16,
+          "endLine": 43,
+          "methods": [],
+          "properties": [
+            "id",
+            "title",
+            "isbn",
+            "publishedDate",
+            "price",
+            "authorId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BookDTO",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/entity/BookEntity.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 34,
+      "classes": [
+        {
+          "name": "BookEntity",
+          "startLine": 15,
+          "endLine": 44,
+          "methods": [],
+          "properties": [
+            "id",
+            "title",
+            "isbn",
+            "publishedDate",
+            "price",
+            "author"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BookEntity",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/example/library/repository/BookRepository.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 17,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "BookRepository",
+          "startLine": 10,
+          "endLine": 17,
+          "methods": [
+            "findByTitleContainingIgnoreCase",
+            "findByPublishedDateAfter",
+            "findByAuthorId",
+            "existsByAuthorId"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BookRepository",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    }
+  ]
+}

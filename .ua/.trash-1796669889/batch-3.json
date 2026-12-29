@@ -1,0 +1,190 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "type": "file",
+      "name": "AuditComntroller.java",
+      "filePath": "src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "summary": "REST controller using Hibernate Envers AuditReader to retrieve historical revisions of author entities.",
+      "tags": [
+        "api-handler",
+        "auditing",
+        "envers"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/Controller/AuditComntroller.java:AuditComntroller",
+      "type": "class",
+      "name": "AuditComntroller",
+      "filePath": "src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "lineRange": [
+        17,
+        33
+      ],
+      "summary": "AuditComntroller class in AuditComntroller.java.",
+      "tags": [
+        "api-handler",
+        "auditing",
+        "envers"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/example/library/Controller/AuditComntroller.java:getAuthorRevision",
+      "type": "function",
+      "name": "getAuthorRevision",
+      "filePath": "src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "lineRange": [
+        23,
+        32
+      ],
+      "summary": "Method getAuthorRevision in AuditComntroller.java.",
+      "tags": [
+        "api-handler",
+        "auditing",
+        "envers"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/entity/AuthorEntity.java",
+      "type": "file",
+      "name": "AuthorEntity.java",
+      "filePath": "src/main/java/com/example/library/entity/AuthorEntity.java",
+      "summary": "JPA entity representing authors with Hibernate Envers auditing and a one-to-many relationship to books.",
+      "tags": [
+        "data-model",
+        "jpa-entity",
+        "database"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/entity/AuthorEntity.java:AuthorEntity",
+      "type": "class",
+      "name": "AuthorEntity",
+      "filePath": "src/main/java/com/example/library/entity/AuthorEntity.java",
+      "lineRange": [
+        15,
+        39
+      ],
+      "summary": "AuthorEntity class in AuthorEntity.java.",
+      "tags": [
+        "data-model",
+        "jpa-entity",
+        "database"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/example/library/repository/AuthorRepository.java",
+      "type": "file",
+      "name": "AuthorRepository.java",
+      "filePath": "src/main/java/com/example/library/repository/AuthorRepository.java",
+      "summary": "Spring Data JPA repository for author persistence and case-insensitive name search.",
+      "tags": [
+        "repository",
+        "data-access",
+        "jpa"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/example/library/repository/AuthorRepository.java:AuthorRepository",
+      "type": "class",
+      "name": "AuthorRepository",
+      "filePath": "src/main/java/com/example/library/repository/AuthorRepository.java",
+      "lineRange": [
+        10,
+        14
+      ],
+      "summary": "AuthorRepository class in AuthorRepository.java.",
+      "tags": [
+        "repository",
+        "data-access",
+        "jpa"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "target": "file:src/main/java/com/example/library/entity/AuthorEntity.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "target": "class:src/main/java/com/example/library/Controller/AuditComntroller.java:AuditComntroller",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "target": "class:src/main/java/com/example/library/Controller/AuditComntroller.java:AuditComntroller",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/Controller/AuditComntroller.java",
+      "target": "function:src/main/java/com/example/library/Controller/AuditComntroller.java:getAuthorRevision",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/entity/AuthorEntity.java",
+      "target": "class:src/main/java/com/example/library/entity/AuthorEntity.java:AuthorEntity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/entity/AuthorEntity.java",
+      "target": "class:src/main/java/com/example/library/entity/AuthorEntity.java:AuthorEntity",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/example/library/repository/AuthorRepository.java",
+      "target": "file:src/main/java/com/example/library/entity/AuthorEntity.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/repository/AuthorRepository.java",
+      "target": "file:src/main/java/com/example/library/entity/BookEntity.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/main/java/com/example/library/repository/AuthorRepository.java",
+      "target": "class:src/main/java/com/example/library/repository/AuthorRepository.java:AuthorRepository",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/main/java/com/example/library/repository/AuthorRepository.java",
+      "target": "class:src/main/java/com/example/library/repository/AuthorRepository.java:AuthorRepository",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:src/main/java/com/example/library/entity/AuthorEntity.java:AuthorEntity",
+      "target": "class:src/main/java/com/example/library/entity/AuditableEntity.java:AuditableEntity",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

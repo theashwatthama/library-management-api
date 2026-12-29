@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 28,
+  "totalBatches": 5,
+  "exportsByPath": {
+    ".gitattributes": [],
+    "mvnw": [],
+    "src/main/java/com/example/library/Config/AppConfig.java": [
+      "getModelMapper",
+      "AppConfig"
+    ],
+    "src/main/java/com/example/library/Controller/AuditComntroller.java": [
+      "AuditComntroller"
+    ],
+    "src/main/java/com/example/library/Controller/AuthorController.java": [
+      "AuthorController",
+      "AuthorController"
+    ],
+    "src/main/java/com/example/library/Controller/BookController.java": [
+      "BookController",
+      "deleteBookById",
+      "BookController"
+    ],
+    "src/main/java/com/example/library/LibraryManagementApplication.java": [
+      "main",
+      "LibraryManagementApplication"
+    ],
+    "src/main/java/com/example/library/Service/AuthorService.java": [
+      "AuthorService",
+      "getAutherById",
+      "getAllAuthors",
+      "createAuthor",
+      "findByName",
+      "deleteAuthor",
+      "updateAuthor",
+      "isExists",
+      "AuthorService"
+    ],
+    "src/main/java/com/example/library/Service/BookService.java": [
+      "BookService",
+      "createBook",
+      "getAll",
+      "getBookById",
+      "updateBook",
+      "isExists",
+      "deleteBook",
+      "assignAuthor",
+      "searchBookByTitle",
+      "findByPublishedAfter",
+      "findByAuthorId",
+      "BookService"
+    ],
+    "src/main/java/com/example/library/advices/ApiError.java": [
+      "ApiError"
+    ],
+    "src/main/java/com/example/library/advices/ApiResponse.java": [
+      "ApiResponse",
+      "ApiResponse",
+      "ApiResponse",
+      "ApiResponse"
+    ],
+    "src/main/java/com/example/library/advices/GlobalExceptionHandler.java": [
+      "handleResourseNotFound",
+      "handleValidationError",
+      "illegalstateHandler",
+      "ServerError",
+      "handleDataIntegrityViolation",
+      "GlobalExceptionHandler"
+    ],
+    "src/main/java/com/example/library/advices/GlobalResponseHandler.java": [
+      "supports",
+      "beforeBodyWrite",
+      "GlobalResponseHandler"
+    ],
+    "src/main/java/com/example/library/advices/ResourceNotFoundException.java": [
+      "ResourceNotFoundException",
+      "ResourceNotFoundException"
+    ],
+    "src/main/java/com/example/library/auth/AuditorAwareImpl.java": [
+      "getCurrentAuditor",
+      "AuditorAwareImpl"
+    ],
+    "src/main/java/com/example/library/dto/AuthorDTO.java": [
+      "AuthorDTO"
+    ],
+    "src/main/java/com/example/library/dto/BookDTO.java": [
+      "BookDTO"
+    ],
+    "src/main/java/com/example/library/entity/AuditableEntity.java": [
+      "AuditableEntity"
+    ],
+    "src/main/java/com/example/library/entity/AuthorEntity.java": [
+      "AuthorEntity"
+    ],
+    "src/main/java/com/example/library/entity/BookEntity.java": [
+      "BookEntity"
+    ],
+    "src/main/java/com/example/library/repository/AuthorRepository.java": [
+      "AuthorRepository"
+    ],
+    "src/main/java/com/example/library/repository/BookRepository.java": [
+      "BookRepository"
+    ],
+    "src/test/java/com/example/library/LibraryManagementApplicationTests.java": []
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": "src/main/java/com/example/library/Controller/BookController.java",
+          "language": "java",
+          "sizeLines": 78,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/Service/BookService.java",
+          "language": "java",
+          "sizeLines": 113,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/dto/BookDTO.java",
+          "language": "java",
+          "sizeLines": 43,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/entity/BookEntity.java",
+          "language": "java",
+          "sizeLines": 44,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/repository/BookRepository.java",
+          "language": "java",
+          "sizeLines": 17,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "src/main/java/com/example/library/Controller/BookController.java": [
+          "src/main/java/com/example/library/Service/BookService.java",
+          "src/main/java/com/example/library/dto/BookDTO.java"
+        ],
+        "src/main/java/com/example/library/Service/BookService.java": [
+          "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+          "src/main/java/com/example/library/dto/BookDTO.java",
+          "src/main/java/com/example/library/entity/AuthorEntity.java",
+          "src/main/java/com/example/library/entity/BookEntity.java",
+          "src/main/java/com/example/library/repository/AuthorRepository.java",
+          "src/main/java/com/example/library/repository/BookRepository.java"
+        ],
+        "src/main/java/com/example/library/dto/BookDTO.java": [],
+        "src/main/java/com/example/library/entity/BookEntity.java": [],
+        "src/main/java/com/example/library/repository/BookRepository.java": [
+          "src/main/java/com/example/library/entity/BookEntity.java"
+        ]
+      },
+      "neighborMap": {
+        "src/main/java/com/example/library/Service/BookService.java": [
+          {
+            "path": "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+            "batchIndex": 2,
+            "symbols": [
+              "ResourceNotFoundException",
+              "ResourceNotFoundException"
+            ]
+          },
+          {
+            "path": "src/main/java/com/example/library/entity/AuthorEntity.java",
+            "batchIndex": 3,
+            "symbols": [
+              "AuthorEntity"
+            ]
+          },
+          {
+            "path": "src/main/java/com/example/library/repository/AuthorRepository.java",
+            "batchIndex": 3,
+            "symbols": [
+              "AuthorRepository"
+            ]
+          }
+        ],
+        "src/main/java/com/example/library/dto/BookDTO.java": [
+          {
+            "path": "src/main/java/com/example/library/Controller/AuthorController.java",
+            "batchIndex": 2,
+            "symbols": [
+              "AuthorController",
+              "AuthorController"
+            ]
+          }
+        ],
+        "src/main/java/com/example/library/entity/BookEntity.java": [
+          {
+            "path": "src/main/java/com/example/library/repository/AuthorRepository.java",
+            "batchIndex": 3,
+            "symbols": [
+              "AuthorRepository"
+            ]
+          }
+        ],
+        "src/main/java/com/example/library/repository/BookRepository.java": [
+          {
+            "path": "src/main/java/com/example/library/Service/AuthorService.java",
+            "batchIndex": 2,
+            "symbols": [
+              "AuthorService",
+              "getAutherById",
+              "getAllAuthors",
+              "createAuthor",
+              "findByName",
+              "deleteAuthor",
+              "updateAuthor",
+              "isExists",
+              "AuthorService"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": "src/main/java/com/example/library/Controller/AuthorController.java",
+          "language": "java",
+          "sizeLines": 55,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/Service/AuthorService.java",
+          "language": "java",
+          "sizeLines": 84,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+          "language": "java",
+          "sizeLines": 7,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/dto/AuthorDTO.java",
+          "language": "java",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "src/main/java/com/example/library/Controller/AuthorController.java": [
+          "src/main/java/com/example/library/Service/AuthorService.java",
+          "src/main/java/com/example/library/dto/AuthorDTO.java",
+          "src/main/java/com/example/library/dto/BookDTO.java"
+        ],
+        "src/main/java/com/example/library/Service/AuthorService.java": [
+          "src/main/java/com/example/library/advices/ResourceNotFoundException.java",
+          "src/main/java/com/example/library/dto/AuthorDTO.java",
+          "src/main/java/com/example/library/entity/AuthorEntity.java",
+          "src/main/java/com/example/library/repository/AuthorRepository.java",
+          "src/main/java/com/example/library/repository/BookRepository.java"
+        ],
+        "src/main/java/com/example/library/advices/ResourceNotFoundException.java": [],
+        "src/main/java/com/example/library/dto/AuthorDTO.java": []
+      },
+      "neighborMap": {
+        "src/main/java/com/example/library/Controller/AuthorController.java": [
+          {
+            "path": "src/main/java/com/example/library/dto/BookDTO.java",
+            "batchIndex": 1,
+            "symbols": [
+              "BookDTO"
+            ]
+          }
+        ],
+        "src/main/java/com/example/library/Service/AuthorService.java": [
+          {
+            "path": "src/main/java/com/example/library/entity/AuthorEntity.java",
+            "batchIndex": 3,
+            "symbols": [
+              "AuthorEntity"
+            ]
+          },
+          {
+            "path": "src/main/java/com/example/library/repository/AuthorRepository.java",
+            "batchIndex": 3,
+            "symbols": [
+              "AuthorRepository"
+            ]
+          },
+          {
+            "path": "src/main/java/com/example/library/repository/BookRepository.java",
+            "batchIndex": 1,
+            "symbols": [
+              "BookRepository"
+            ]
+          }
+        ],
+        "src/main/java/com/example/library/advices/ResourceNotFoundException.java": [
+          {
+            "path": "src/main/java/com/example/library/Service/BookService.java",
+            "batchIndex": 1,
+            "symbols": [
+              "BookService",
+              "createBook",
+              "getAll",
+              "getBookById",
+              "updateBook",
+              "isExists",
+              "deleteBook",
+              "assignAuthor",
+              "searchBookByTitle",
+              "findByPublishedAfter",
+              "findByAuthorId",
+              "BookService"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "batchIndex": 3,
+      "files": [
+        {
+          "path": "src/main/java/com/example/library/Controller/AuditComntroller.java",
+          "language": "java",
+          "sizeLines": 33,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/entity/AuthorEntity.java",
+          "language": "java",
+          "sizeLines": 39,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/repository/AuthorRepository.java",
+          "language": "java",
+          "sizeLines": 13,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "src/main/java/com/example/library/Controller/AuditComntroller.java": [
+          "src/main/java/com/example/library/entity/AuthorEntity.java"
+        ],
+        "src/main/java/com/example/library/entity/AuthorEntity.java": [],
+        "src/main/java/com/example/library/repository/AuthorRepository.java": [
+          "src/main/java/com/example/library/entity/AuthorEntity.java",
+          "src/main/java/com/example/library/entity/BookEntity.java"
+        ]
+      },
+      "neighborMap": {
+        "src/main/java/com/example/library/entity/AuthorEntity.java": [
+          {
+            "path": "src/main/java/com/example/library/Service/AuthorService.java",
+            "batchIndex": 2,
+            "symbols": [
+              "AuthorService",
+              "getAutherById",
+              "getAllAuthors",
+              "createAuthor",
+              "findByName",
+              "deleteAuthor",
+              "updateAuthor",
+              "isExists",
+              "AuthorService"
+            ]
+          },
+          {
+            "path": "src/main/java/com/example/library/Service/BookService.java",
+            "batchIndex": 1,
+            "symbols": [
+              "BookService",
+              "createBook",
+              "getAll",
+              "getBookById",
+              "updateBook",
+              "isExists",
+              "deleteBook",
+              "assignAuthor",
+              "searchBookByTitle",
+              "findByPublishedAfter",
+              "findByAuthorId",
+              "BookService"
+            ]
+          }
+        ],
+        "src/main/java/com/example/library/repository/AuthorRepository.java": [
+          {
+            "path": "src/main/java/com/example/library/entity/BookEntity.java",
+            "batchIndex": 1,
+            "symbols": [
+              "BookEntity"
+            ]
+          },
+          {
+            "path": "src/main/java/com/example/library/Service/AuthorService.java",
+            "batchIndex": 2,
+            "symbols": [
+              "AuthorService",
+              "getAutherById",
+              "getAllAuthors",
+              "createAuthor",
+              "findByName",
+              "deleteAuthor",
+              "updateAuthor",
+              "isExists",
+              "AuthorService"
+            ]
+          },
+          {
+            "path": "src/main/java/com/example/library/Service/BookService.java",
+            "batchIndex": 1,
+            "symbols": [
+              "BookService",
+              "createBook",
+              "getAll",
+              "getBookById",
+              "updateBook",
+              "isExists",
+              "deleteBook",
+              "assignAuthor",
+              "searchBookByTitle",
+              "findByPublishedAfter",
+              "findByAuthorId",
+              "BookService"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "batchIndex": 4,
+      "files": [
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 318,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "mvnw.cmd",
+          "language": "batch",
+          "sizeLines": 189,
+          "fileCategory": "script"
+        },
+        {
+          "path": "pom.xml",
+          "language": "xml",
+          "sizeLines": 145,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "README.md": [],
+        "mvnw.cmd": [],
+        "pom.xml": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 5,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "language": "unknown",
+          "sizeLines": 2,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".mvn/wrapper/maven-wrapper.properties",
+          "language": "properties",
+          "sizeLines": 3,
+          "fileCategory": "config"
+        },
+        {
+          "path": "mvnw",
+          "language": "unknown",
+          "sizeLines": 295,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/Config/AppConfig.java",
+          "language": "java",
+          "sizeLines": 23,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/LibraryManagementApplication.java",
+          "language": "java",
+          "sizeLines": 12,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/advices/ApiError.java",
+          "language": "java",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/advices/ApiResponse.java",
+          "language": "java",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/advices/GlobalExceptionHandler.java",
+          "language": "java",
+          "sizeLines": 93,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/advices/GlobalResponseHandler.java",
+          "language": "java",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/auth/AuditorAwareImpl.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/example/library/entity/AuditableEntity.java",
+          "language": "java",
+          "sizeLines": 32,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/resources/application.properties",
+          "language": "properties",
+          "sizeLines": 17,
+          "fileCategory": "config"
+        },
+        {
+          "path": "src/test/java/com/example/library/LibraryManagementApplicationTests.java",
+          "language": "java",
+          "sizeLines": 13,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".gitattributes": [],
+        ".mvn/wrapper/maven-wrapper.properties": [],
+        "mvnw": [],
+        "src/main/java/com/example/library/Config/AppConfig.java": [
+          "src/main/java/com/example/library/auth/AuditorAwareImpl.java"
+        ],
+        "src/main/java/com/example/library/LibraryManagementApplication.java": [],
+        "src/main/java/com/example/library/advices/ApiError.java": [],
+        "src/main/java/com/example/library/advices/ApiResponse.java": [],
+        "src/main/java/com/example/library/advices/GlobalExceptionHandler.java": [],
+        "src/main/java/com/example/library/advices/GlobalResponseHandler.java": [],
+        "src/main/java/com/example/library/auth/AuditorAwareImpl.java": [],
+        "src/main/java/com/example/library/entity/AuditableEntity.java": [],
+        "src/main/resources/application.properties": [],
+        "src/test/java/com/example/library/LibraryManagementApplicationTests.java": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

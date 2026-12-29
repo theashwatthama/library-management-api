@@ -1,10 +1,7 @@
 package com.example.library.entity;
 
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 import org.hibernate.envers.Audited;
 import org.springframework.data.jpa.domain.support.AuditingEntityListener;
 
@@ -19,6 +16,7 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @EntityListeners(AuditingEntityListener.class)
 @Audited
+@Builder
 @Table(name = "Books")
 public class BookEntity extends AuditableEntity{
 
